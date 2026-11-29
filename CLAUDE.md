@@ -81,6 +81,7 @@ Defined in `config/kibard.keymap`. Layer indices:
 | 10 | Hex | `LT_TH L_HEX SE_PLUS` on Numpad (pos 19) |
 | 11 | Mouse fast | left thumb hold (pos 31) on Mouse |
 | 12 | Mouse slow | left thumb hold (pos 30) on Mouse |
+| 13 | Workspace | `HML_LT L_WKSP Y` hold on Graphmod (pos 20); Ctrl+Alt+H and Ctrl+Alt+A at pos 12, 13 |
 
 `L_MAIN` always equals `L_GRAPHMOD` (layer 0); `&to L_MAIN` on the Numpad, Mouse, Navigate, Functions and BT layers is the way back. The only combo defined is `combo_esc`: positions `1+2` within 40 ms sends `ESC`, on the Graphmod layer only (on Alpha+ those keys are L and T).
 
@@ -200,13 +201,11 @@ from Oryx's public GraphQL API, folds the Voyager's 52 keys onto the Kibård's
 `tools/oryx-snapshot.json` is the last-synced state; it is the diff's baseline
 and belongs in the commit that ports the change.
 
-The Kibård holds Symbols on the middle fingers, M and Ä (pos 22, 27), instead
-of the Voyager's P and K (pos 21, 28), which hold Vim instead, and M has no
-Ctrl+Alt hold. Until Oryx
-is changed to match, `compare` lists these keys, and a sync should leave them
-alone. The Kibård also keeps `<` and `_` on Symbols at pos 21 and 28, where
-Oryx has `&trans`, because Oryx can't bind a key on the layer that its own hold
-activates.
+Both boards hold Symbols on the middle fingers, M and Ä (pos 22, 27), and Vim
+on P and K (pos 21, 28). The Kibård keeps `<`, `>`, `}` and `_` on Symbols at
+pos 21, 22, 27 and 28, and `vim_win_right` on Vim at pos 28, where Oryx has
+`&trans`. Oryx can't bind a key on the layer that its own hold activates;
+on the Kibård, holding one middle finger leaves the other free.
 
 Two tables in the script encode the port and are asserted on every run, so a
 rename or reorder in Oryx fails loudly instead of diffing the wrong layers:
@@ -214,5 +213,6 @@ rename or reorder in Oryx fails loudly instead of diffing the wrong layers:
 - `POSITION_MAP` — Voyager key index → Kibård position (the Kibård uses the
   Voyager's inner 5 columns of rows 1–3, plus both thumb pairs).
 - `LAYER_MAP` — Oryx layer → ZMK layer. The two differ in order: Oryx
-  5 Vim → ZMK 7, Oryx 6 Navigate → ZMK 6, Oryx 8 Hex → ZMK 10. ZMK layer 9
-  (Bluetooth) has no Oryx counterpart, so nothing maps onto it.
+  6 Vim → ZMK 7, Oryx 7 Navigate → ZMK 6, Oryx 9 Hex → ZMK 10, Oryx 10
+  workspc → ZMK 13. ZMK layer 9 (Bluetooth) and the mouse speed layers 11
+  and 12 have no Oryx counterpart, so nothing maps onto them.

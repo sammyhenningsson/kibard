@@ -19,7 +19,7 @@ OUT="${1:-$REPO/companion/images}"
 WORK="$(mktemp -d)"
 trap 'rm -rf "$WORK"' EXIT
 
-# Layer name in the keymap -> image basename, in layer-index order (0..10).
+# Layer name in the keymap -> image basename, in layer-index order (0..10, then 13).
 LAYERS=(
     Graphmod:graphmod
     Symbols:symbols
@@ -32,6 +32,7 @@ LAYERS=(
     Functions:functions
     BT:bt
     Hex:hex
+    Workspace:workspace
 )
 
 mkdir -p "$OUT"

@@ -1,7 +1,7 @@
 {
  "layoutId": "6ye0X",
  "revision": {
-  "hashId": "bvov9V",
+  "hashId": "Qz0j4K",
   "layers": [
    {
     "keys": [
@@ -118,6 +118,10 @@
       }
      },
      {
+      "hold": {
+       "code": "MO",
+       "layer": 10
+      },
       "tap": {
        "code": "KC_Y"
       }
@@ -125,7 +129,7 @@
      {
       "hold": {
        "code": "MO",
-       "layer": 1
+       "layer": 6
       },
       "tap": {
        "code": "KC_P"
@@ -133,10 +137,8 @@
      },
      {
       "hold": {
-       "code": "KC_LEFT_ALT",
-       "modifiers": {
-        "leftCtrl": true
-       }
+       "code": "MO",
+       "layer": 1
       },
       "tap": {
        "code": "KC_M"
@@ -162,12 +164,8 @@
       }
      },
      {
-      "hold": {
-       "code": "MO",
-       "layer": 1
-      },
       "tap": {
-       "code": "KC_ESCAPE"
+       "code": "KC_LEFT_SHIFT"
       }
      },
      {
@@ -269,10 +267,7 @@
      },
      {
       "hold": {
-       "code": "KC_LEFT_ALT",
-       "modifiers": {
-        "leftCtrl": true
-       }
+       "code": "KC_RIGHT_GUI"
       },
       "tap": {
        "code": "KC_I"
@@ -294,6 +289,10 @@
       }
      },
      {
+      "hold": {
+       "code": "MO",
+       "layer": 1
+      },
       "tap": {
        "code": "SE_ADIA"
       }
@@ -301,13 +300,19 @@
      {
       "hold": {
        "code": "MO",
-       "layer": 1
+       "layer": 6
       },
       "tap": {
        "code": "KC_K"
       }
      },
      {
+      "hold": {
+       "code": "KC_LEFT_ALT",
+       "modifiers": {
+        "leftCtrl": true
+       }
+      },
       "tap": {
        "code": "SE_OSLH"
       }
@@ -415,11 +420,7 @@
       }
      },
      {},
-     {
-      "tap": {
-       "code": "SE_GRTR"
-      }
-     },
+     {},
      {
       "tap": {
        "code": "KC_EXLM"
@@ -505,11 +506,7 @@
        "code": "SE_LCBR"
       }
      },
-     {
-      "tap": {
-       "code": "SE_RCBR"
-      }
-     },
+     {},
      {},
      {
       "tap": {
@@ -811,26 +808,23 @@
        "code": "KC_LEFT_SHIFT"
       },
       "tap": {
-       "code": "KC_R",
-       "modifiers": {
-        "leftCtrl": true
-       }
+       "code": "SE_SLSH"
       }
      },
      {
+      "hold": {
+       "code": "KC_LEFT_CTRL"
+      },
       "tap": {
-       "code": "KC_T",
-       "modifiers": {
-        "leftCtrl": true
-       }
+       "code": "SE_QUES"
       }
      },
      {
+      "hold": {
+       "code": "KC_LEFT_ALT"
+      },
       "tap": {
-       "code": "KC_S",
-       "modifiers": {
-        "leftCtrl": true
-       }
+       "code": "SE_DQUO"
       }
      },
      {
@@ -856,10 +850,7 @@
      },
      {
       "tap": {
-       "code": "KC_C",
-       "modifiers": {
-        "leftCtrl": true
-       }
+       "code": "KC_EXLM"
       }
      },
      {
@@ -1938,34 +1929,7 @@
        }
       }
      },
-     {
-      "tap": {
-       "code": "KC_TRANSPARENT",
-       "macro": {
-        "keys": [
-         {
-          "code": "KC_W",
-          "delay": 10,
-          "modifiers": {
-           "leftAlt": false,
-           "leftCtrl": true,
-           "leftGui": false,
-           "leftShift": false,
-           "rightAlt": false,
-           "rightCtrl": false,
-           "rightGui": false,
-           "rightShift": false
-          }
-         },
-         {
-          "code": "KC_L",
-          "delay": 10,
-          "modifiers": null
-         }
-        ]
-       }
-      }
-     },
+     {},
      {
       "tap": {
        "code": "KC_NO"
@@ -2524,6 +2488,188 @@
     ],
     "position": 9,
     "title": "Hex"
+   },
+   {
+    "keys": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {
+      "tap": {
+       "code": "KC_NO"
+      }
+     },
+     {
+      "tap": {
+       "code": "KC_NO"
+      }
+     },
+     {
+      "tap": {
+       "code": "KC_NO"
+      }
+     },
+     {
+      "tap": {
+       "code": "KC_NO"
+      }
+     },
+     {
+      "tap": {
+       "code": "KC_NO"
+      }
+     },
+     {},
+     {
+      "tap": {
+       "code": "KC_NO"
+      }
+     },
+     {
+      "tap": {
+       "code": "KC_NO"
+      }
+     },
+     {
+      "tap": {
+       "code": "KC_H",
+       "modifiers": {
+        "leftAlt": true,
+        "leftCtrl": true
+       }
+      }
+     },
+     {
+      "tap": {
+       "code": "KC_A",
+       "modifiers": {
+        "leftAlt": true,
+        "leftCtrl": true
+       }
+      }
+     },
+     {
+      "tap": {
+       "code": "KC_NO"
+      }
+     },
+     {},
+     {},
+     {
+      "tap": {
+       "code": "KC_NO"
+      }
+     },
+     {
+      "tap": {
+       "code": "KC_NO"
+      }
+     },
+     {
+      "tap": {
+       "code": "KC_NO"
+      }
+     },
+     {
+      "tap": {
+       "code": "KC_NO"
+      }
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {
+      "tap": {
+       "code": "KC_NO"
+      }
+     },
+     {
+      "tap": {
+       "code": "KC_NO"
+      }
+     },
+     {
+      "tap": {
+       "code": "KC_NO"
+      }
+     },
+     {
+      "tap": {
+       "code": "KC_NO"
+      }
+     },
+     {
+      "tap": {
+       "code": "KC_NO"
+      }
+     },
+     {},
+     {
+      "tap": {
+       "code": "KC_NO"
+      }
+     },
+     {
+      "tap": {
+       "code": "KC_NO"
+      }
+     },
+     {
+      "tap": {
+       "code": "KC_NO"
+      }
+     },
+     {
+      "tap": {
+       "code": "KC_NO"
+      }
+     },
+     {
+      "tap": {
+       "code": "KC_NO"
+      }
+     },
+     {},
+     {
+      "tap": {
+       "code": "KC_NO"
+      }
+     },
+     {
+      "tap": {
+       "code": "KC_NO"
+      }
+     },
+     {
+      "tap": {
+       "code": "KC_NO"
+      }
+     },
+     {
+      "tap": {
+       "code": "KC_NO"
+      }
+     },
+     {
+      "tap": {
+       "code": "KC_NO"
+      }
+     },
+     {},
+     {},
+     {}
+    ],
+    "position": 10,
+    "title": "workspc"
    }
   ],
   "model": "v1",

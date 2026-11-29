@@ -48,8 +48,13 @@ parse_config:
     # MEH is LC(LS(LALT)): Ctrl+Shift on the Alt keycode, which keymap-drawer
     # draws as "Ctl+Sft+LALT" instead of recognizing it as Meh.
     "&HMR MEH F14": {t: F14, h: MEH}
-    # CTRL_ALT is LC(LALT), likewise drawn as "Ctl+LALT".
-    "&HMR CTRL_ALT I": {t: I, h: "Ctrl+Alt"}
+    # CTRL_ALT is LC(LALT), likewise drawn as "Ctl+LALT"; SE_OO also
+    # preprocesses to SEMI.
+    "&HMR CTRL_ALT SE_OO": {t: "Ö", h: "Ctrl+Alt"}
+    # Numpad home-row mods on Swedish symbols, which preprocess to US keycodes.
+    "&HML_SFT LSHIFT SE_SLASH": {t: "/", h: "LSHIFT"}
+    "&HML LCTRL SE_QUES": {t: "?", h: "LCTRL"}
+    "&HML LALT SE_DQUOT": {t: "\"", h: "LALT"}
     # SE_ADIA preprocesses to APOS, so its Symbols layer-tap needs its own label.
     "&lt L_SYM SE_ADIA": {t: "Ä", h: "Symbols"}
     # Symbols+ layer-taps on Symbols: SE_PIPE and SE_MINUS preprocess to US keycodes.
