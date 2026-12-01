@@ -356,6 +356,14 @@
             ak_fd { trigger-keys = <F>; bindings = <&kp SE_OO>; max-prior-idle-ms = <AS_IDLE_MS>; };
         };
 
+        AK_F: AK_F {
+            compatible = "zmk,behavior-adaptive-key";
+            #binding-cells = <0>;
+            bindings = <&kp F>;
+
+            ak_of { trigger-keys = <O>; bindings = <&kp R>; max-prior-idle-ms = <AS_IDLE_MS>; };
+        };
+
         AK_T: AK_T {
             compatible = "zmk,behavior-adaptive-key";
             #binding-cells = <0>;
@@ -795,7 +803,7 @@
             display-name = "Alpha+";
             bindings = <
                 //╭─────────────────┬─────────────────┬─────────────────┬─────────────────┬─────────────────╮                      ╭─────────────────┬─────────────────┬─────────────────┬─────────────────┬─────────────────╮
-                    &none             &kp L             &AK_D             &kp F             &kp CAPS                                 &kp BSPC          &kp I             &kp Z             &kp E             &none
+                    &none             &kp L             &AK_D             &AK_F             &kp CAPS                                 &kp BSPC          &kp I             &kp Z             &kp E             &none
                 //├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤
                     &HML LGUI N       &AK_S             &AK_T             &HML LALT Y       &kp V                                    &kp DEL           &AK_P             &AK_X             &HMR_SFT RSHIFT SE_AA &kp RET
                 //├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤
