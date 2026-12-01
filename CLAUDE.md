@@ -105,8 +105,8 @@ opt in with a `locking;` property; `&mo` deliberately does not lock.
 `LT_TH` and `LT_SPC` are the layer-tap hold-taps (`&mo` hold, `&kp` tap,
 `tapping-term-ms = 200`, `quick-tap-ms = 150`). They differ on purpose:
 
-- `LT_SPC` (Space/Numpad, pos 30) is `balanced` with `require-prior-idle-ms = 150`.
-  Space is pressed mid-typing constantly, so within 150 ms of another key it
+- `LT_SPC` (Space/Numpad, pos 30) is `balanced` with `require-prior-idle-ms = 100`.
+  Space is pressed mid-typing constantly, so within 100 ms of another key it
   taps instantly, and a roll where Space is released last stays a space.
 - `LT_TH` (every other layer-tap: Return/Navigate, Tab/Alpha+, plus
   `+`/Hex) is `hold-preferred` with no `require-prior-idle-ms`.
