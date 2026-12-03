@@ -1,7 +1,7 @@
 {
  "layoutId": "6ye0X",
  "revision": {
-  "hashId": "Qz0j4K",
+  "hashId": "PBRWqZ",
   "layers": [
    {
     "keys": [
@@ -1293,10 +1293,7 @@
      },
      {
       "tap": {
-       "code": "KC_INSERT",
-       "modifiers": {
-        "leftShift": true
-       }
+       "code": "KC_PSCR"
       }
      },
      {},
@@ -1370,10 +1367,7 @@
      {},
      {
       "tap": {
-       "code": "KC_INSERT",
-       "modifiers": {
-        "leftShift": true
-       }
+       "code": "KC_NO"
       }
      },
      {
@@ -2076,7 +2070,8 @@
      },
      {
       "tap": {
-       "code": "KC_PSCR"
+       "code": "TO",
+       "layer": 3
       }
      },
      {},
@@ -2109,7 +2104,7 @@
      {},
      {
       "tap": {
-       "code": "TO"
+       "code": "KC_NO"
       }
      },
      {
@@ -2124,8 +2119,10 @@
      },
      {
       "tap": {
-       "code": "TO",
-       "layer": 3
+       "code": "KC_INSERT",
+       "modifiers": {
+        "leftShift": true
+       }
       }
      },
      {
