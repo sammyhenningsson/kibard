@@ -39,6 +39,7 @@
 #define SE_RBRACKET RA(N9)
 #define SE_PIPE RA(NUBS)
 #define SE_SECT GRAV
+#define SE_DEG LS(GRAV)
 #define SE_PERCENT LS(N5)
 #define SE_EXCLAM LS(N1)
 #define SE_POUND LS(N3)
@@ -768,7 +769,7 @@
             display-name = "Symbols+";
             bindings = <
                 //╭─────────────────┬─────────────────┬─────────────────┬─────────────────┬─────────────────╮                      ╭─────────────────┬─────────────────┬─────────────────┬─────────────────┬─────────────────╮
-                    &none             &grav             &acut             &trans            &circ                                    &trans            &trans            &ocirc            &kp SE_MICRO      &trans
+                    &none             &grav             &acut             &kp SE_DEG        &circ                                    &trans            &trans            &ocirc            &kp SE_MICRO      &trans
                 //├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤
                     &trans            &kp SE_GRAV       &kp SE_ACUT       &trans            &trans                                   &approx           &tilde            &AK_N             &eacut            &trans
                 //├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤

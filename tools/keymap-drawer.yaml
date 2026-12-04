@@ -32,6 +32,7 @@ parse_config:
     "&kp SE_RBRACKET": "]"
     "&kp SE_PIPE": "|"
     "&kp SE_SECT": "§"
+    "&kp SE_DEG": "°"
     "&kp SE_PERCENT": "%"
     "&kp SE_EXCLAM": "!"
     "&kp SE_POUND": "#"
