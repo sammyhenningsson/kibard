@@ -293,6 +293,7 @@ EQUIVALENT = {
     "AK_LPAR": "mt LALT SE_LPAR", "AK_RPAR": "mt LCTRL SE_RPAR",
     "AK_EQUAL": "kp SE_EQUAL", "AK_LBRACE": "kp SE_LBRACE",
     "AK_RBRACE": "kp SE_RBRACE", "AK_MINUS": "kp SE_MINUS",
+    "AK_N": "kp N",
 }
 
 

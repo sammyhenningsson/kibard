@@ -152,7 +152,7 @@
             hold-trigger-key-positions = <5 6 7 8 9 15 16 17 18 19 25 26 27 28 29 30 31 32 33>;
         };
 
-        // HMR with a momentary layer as the hold (- -> Symbols+ on pos 29),
+        // HMR with a momentary layer as the hold (_ -> Symbols+ on pos 28),
         // mirroring HML_LT.
         HMR_LT: HMR_LT {
             compatible = "zmk,behavior-hold-tap";
@@ -433,6 +433,16 @@
             bindings = <&kp SE_RBRACE>;
 
             ak_apos_rbrace { trigger-keys = <SE_APOS>; bindings = <&kp M>; max-prior-idle-ms = <AS_IDLE_MS>; };
+        };
+
+        // N on Symbols+ types / right after ~, for ~/. The &tilde macro ends
+        // with the Space that completes the dead key, so Space is the trigger.
+        AK_N: AK_N {
+            compatible = "zmk,behavior-adaptive-key";
+            #binding-cells = <0>;
+            bindings = <&kp N>;
+
+            ak_tilde_n { trigger-keys = <SPACE>; bindings = <&kp SE_SLASH>; max-prior-idle-ms = <AS_IDLE_MS>; };
         };
     };
 };
@@ -747,7 +757,7 @@
                 //├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤
                     &kp SE_AT         &HML_SFT LSHIFT SE_SLASH &HML LCTRL SE_QUES  &HML LALT SE_DQUOT  &kp SE_POUND                  &AK_EQUAL         &AK_LPAR          &AK_RPAR          &HMR_SFT RSHIFT SE_APOS &kp SE_PLUS
                 //├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤
-                    &HML_LT L_SYMP SE_PIPE &kp SE_LESS  &kp SE_GRTR       &kp SE_EXCLAM     &kp SE_DOLLAR                            &kp SE_PERCENT    &AK_LBRACE        &AK_RBRACE        &kp SE_UNDER      &HMR_LT L_SYMP SE_MINUS
+                    &kp SE_PIPE       &HML_LT L_SYMP SE_LESS &kp SE_GRTR  &kp SE_EXCLAM     &kp SE_DOLLAR                            &kp SE_PERCENT    &AK_LBRACE        &AK_RBRACE        &HMR_LT L_SYMP SE_UNDER &kp SE_MINUS
                 //╰─────────────────┴─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┴─────────────────╯
                                                                           &trans            &trans                                   &kp SPACE         &kp SE_ASTR
                 //                                                      ╰─────────────────┴─────────────────╯                      ╰─────────────────┴─────────────────╯
@@ -760,7 +770,7 @@
                 //╭─────────────────┬─────────────────┬─────────────────┬─────────────────┬─────────────────╮                      ╭─────────────────┬─────────────────┬─────────────────┬─────────────────┬─────────────────╮
                     &none             &grav             &acut             &trans            &circ                                    &trans            &trans            &ocirc            &kp SE_MICRO      &trans
                 //├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤
-                    &trans            &kp SE_GRAV       &kp SE_ACUT       &trans            &trans                                   &approx           &kp SE_SLASH      &kp N             &eacut            &tilde
+                    &trans            &kp SE_GRAV       &kp SE_ACUT       &trans            &trans                                   &approx           &tilde            &AK_N             &eacut            &trans
                 //├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤
                     &trans            &lte              &gte              &trans            &trans                                   &trans            &kp SE_STERLING   &kp SE_EURO       &trans            &trans
                 //╰─────────────────┴─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┴─────────────────╯

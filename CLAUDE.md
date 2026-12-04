@@ -70,7 +70,7 @@ Defined in `config/kibard.keymap`. Layer indices:
 |---|------|-----------|
 | 0 | Graphmod (default) | base layer |
 | 1 | Symbols | M / Ä hold on Graphmod (`lt L_SYM`, pos 22, 27) |
-| 2 | Symbols+ | `HML_LT L_SYMP SE_PIPE` / `HMR_LT L_SYMP SE_MINUS` hold on Symbols (pos 20, 29) |
+| 2 | Symbols+ | `HML_LT L_SYMP SE_LESS` / `HMR_LT L_SYMP SE_UNDER` hold on Symbols (ring fingers, pos 21, 28) |
 | 3 | Numpad | left thumb hold (`LT_SPC L_NUM SPACE`, pos 30), or `to L_NUM` from Navigate |
 | 4 | Mouse | `HML_LT L_MOUSE N` hold (pos 10) |
 | 5 | Alpha+ | right thumb hold (`LT_TH L_ALPHAP TAB`, pos 33), or `lt L_ALPHAP N0` on Numpad (pos 33) |
@@ -128,9 +128,9 @@ overrides near the top of `kibard.keymap`; the two numbers are
 `HML_SFT` / `HMR_SFT` are the same but with `require-prior-idle-ms = 100`, and every Shift home-row mod uses them. `require-prior-idle-ms` is a per-behavior property, so a separate behavior is the only way to give Shift a different value than Ctrl/Alt.
 
 `HML_LT` is `HML` with `&mo` as the hold, used for N (pos 10) → Mouse and for
-`|` (pos 20) → Symbols+; since the thumbs are hold triggers, the mouse speed
-layers work right after it. `HMR_LT` is its right-hand mirror, used for `-`
-(pos 29) → Symbols+.
+`<` (pos 21) → Symbols+; since the thumbs are hold triggers, the mouse speed
+layers work right after it. `HMR_LT` is its right-hand mirror, used for `_`
+(pos 28) → Symbols+.
 
 `CAP(k)` (tap `k`, hold for `Shift+k`) is a plain time-based hold-tap on the
 `NUM` behavior, not a home-row mod: Alpha+ uses it for J, and for P inside `AK_P`. `tools/sync-oryx.py`
@@ -160,6 +160,10 @@ then D and S on Alpha+, types `för`. Like the `AS_*` keys, they fire only withi
 contractions: right after `'`, `(` types T, `)` types S, `=` types V, `{`
 types D and `}` types M (`don't`, `it's`, `I've`, `I'd`, `I'm`). Because `')` is common in
 code (`f('x')`), a fast `'` then `)` types `'S`. Backspace, then `)`, gets the paren.
+
+`AK_N` on Symbols+ (pos 17) types `/` right after `~` (pos 16), for `~/`. The
+`&tilde` macro ends with the Space that completes the dead key, so its trigger
+is `SPACE`: Space then Symbols+ N within `AS_IDLE_MS` also types `/`.
 
 `AK_MINUS` on Alpha+ (pos 27) sends Enter right after `;`, to end a line
 without leaving the layer. Its trigger is `SE_SEMI` (Shift+comma), so a plain comma

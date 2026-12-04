@@ -57,9 +57,9 @@ parse_config:
     "&HML LALT SE_DQUOT": {t: "\"", h: "LALT"}
     # SE_ADIA preprocesses to APOS, so its Symbols layer-tap needs its own label.
     "&lt L_SYM SE_ADIA": {t: "Ä", h: "Symbols"}
-    # Symbols+ layer-taps on Symbols: SE_PIPE and SE_MINUS preprocess to US keycodes.
-    "&HML_LT L_SYMP SE_PIPE": {t: "|", h: "Symbols+"}
-    "&HMR_LT L_SYMP SE_MINUS": {t: "-", h: "Symbols+"}
+    # Symbols+ layer-taps on Symbols: SE_LESS and SE_UNDER preprocess to US keycodes.
+    "&HML_LT L_SYMP SE_LESS": {t: "<", h: "Symbols+"}
+    "&HMR_LT L_SYMP SE_UNDER": {t: "_", h: "Symbols+"}
     # Dead-key macros: each taps the dead key and then the character that
     # completes it, so they draw as the composed result, not the dead key.
     "&acut": "´"
@@ -95,6 +95,7 @@ parse_config:
     "&AK_EQUAL": {t: "=", s: "'→V"}
     "&AK_LBRACE": {t: "{", s: "'→D"}
     "&AK_RBRACE": {t: "}", s: "'→M"}
+    "&AK_N": {t: "N", s: "~→/"}
     # Vim macros: label each with the command it types.
     "&vim_write": ":w"
     "&vim_force_write": ":w!"
