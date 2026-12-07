@@ -69,7 +69,7 @@ Defined in `config/kibard.keymap`. Layer indices:
 | # | Name | Activation |
 |---|------|-----------|
 | 0 | Graphmod (default) | base layer |
-| 1 | Symbols | M / Ä hold on Graphmod (`lt L_SYM`, pos 22, 27) |
+| 1 | Symbols | M / Ä hold on Graphmod (`lt L_SYM`, pos 22, 27), or left inner thumb hold (`LT_SK L_SYM LSHIFT`, pos 31) |
 | 2 | Symbols+ | `HML_LT L_SYMP SE_LESS` / `HMR_LT L_SYMP SE_UNDER` hold on Symbols (ring fingers, pos 21, 28) |
 | 3 | Numpad | left thumb hold (`LT_SPC L_NUM SPACE`, pos 30), or `to L_NUM` from Navigate |
 | 4 | Mouse | `HML_LT L_MOUSE N` hold (pos 10) |
@@ -96,13 +96,13 @@ to drop back to Graphmod.
 
 This relies on ZMK's layer *locking* ([zmk#2717](https://github.com/zmkfirmware/zmk/pull/2717)):
 `&to` and `&tog` mark a layer locked, and a locked layer ignores deactivation
-from non-locking behaviors such as the `&mo` inside `LT_TH`/`LT_SPC`/`&lt`. It is not in
+from non-locking behaviors such as the `&mo` inside `LT_TH`/`LT_SPC`/`LT_SK`/`&lt`. It is not in
 v0.3, which is why `config/west.yml` tracks ZMK `main`. Custom layer behaviors
 opt in with a `locking;` property; `&mo` deliberately does not lock.
 
 ### Thumb layer-taps
 
-`LT_TH` and `LT_SPC` are the layer-tap hold-taps (`&mo` hold, `&kp` tap,
+`LT_TH`, `LT_SPC` and `LT_SK` are the layer-tap hold-taps (`&mo` hold,
 `tapping-term-ms = 200`, `quick-tap-ms = 150`). They differ on purpose:
 
 - `LT_SPC` (Space/Numpad, pos 30) is `balanced` with `require-prior-idle-ms = 100`.
@@ -112,6 +112,14 @@ opt in with a `locking;` property; `&mo` deliberately does not lock.
   `+`/Hex) is `hold-preferred` with no `require-prior-idle-ms`.
   Alpha+ and Navigate are held mid-word, so an idle guard would turn a fast
   hold into Tab or Return.
+- `LT_SK` (Shift/Symbols, pos 31) taps `&sk`, not `&kp`: a tap is a sticky
+  Shift for the next key, and a hold is Symbols, `hold-preferred` like `LT_TH`.
+  `&sk` has `quick-release`, so the Shift ends when the next key goes down,
+  not when it comes up, and a fast roll doesn't capitalize two letters.
+  No key holds Shift on the thumb anymore. Sticky Shift survives home-row mod
+  presses, so tap it and then Ctrl+T gives Ctrl+Shift+T. Navigate, Numpad,
+  Functions, BT and Workspace have `&trans` at pos 31, so the same key works
+  there. For Shift+arrow selection, Navigate has `&kp LSHIFT` at pos 11.
 
 ### Mouse speed
 

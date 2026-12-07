@@ -213,6 +213,19 @@
             flavor = "balanced";
         };
 
+        // Left inner thumb: tap for a sticky Shift (it shifts the next key),
+        // hold for Symbols. hold-preferred like LT_TH, so the layer is on as
+        // soon as another key goes down.
+        LT_SK: LT_SK {
+            compatible = "zmk,behavior-hold-tap";
+            bindings = <&mo>, <&sk>;
+
+            #binding-cells = <2>;
+            tapping-term-ms = <200>;
+            quick-tap-ms = <150>;
+            flavor = "hold-preferred";
+        };
+
         // Adaptive keys on Graphmod. Two are swaps [X, Y, Z]: right after X,
         // keys Y and Z trade places, via a pair of adaptive keys pointing at
         // each other: [U, E, O] and [S, D, C]. The rest are one-way: HD -> HÅ,
@@ -477,6 +490,12 @@
     continue-list = <SE_UNDER SE_MINUS BSPC DEL>;
 };
 
+// Release the sticky Shift on LT_SK as soon as the next key goes down, so a
+// fast roll into a second letter doesn't capitalize it too.
+&sk {
+    quick-release;
+};
+
 / {
     macros {
         vim_write: vim_write {
@@ -738,7 +757,7 @@
                 //├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤
                     &HML_LT L_WKSP Y  &AS_P             &lt L_SYM M       &AS_C             &kp COMMA                                &kp DOT           &kp L             &lt L_SYM SE_ADIA &AS_K             &HMR CTRL_ALT SE_OO
                 //╰─────────────────┴─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┴─────────────────╯
-                                                                          &LT_SPC L_NUM SPACE  &kp LSHIFT                            &LT_TH L_NAV RET  &LT_TH L_ALPHAP TAB
+                                                                          &LT_SPC L_NUM SPACE  &LT_SK L_SYM LSHIFT                   &LT_TH L_NAV RET  &LT_TH L_ALPHAP TAB
                 //                                                      ╰─────────────────┴─────────────────╯                      ╰─────────────────┴─────────────────╯
             >;
         };

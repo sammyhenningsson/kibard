@@ -58,6 +58,8 @@ parse_config:
     "&HML LALT SE_DQUOT": {t: "\"", h: "LALT"}
     # SE_ADIA preprocesses to APOS, so its Symbols layer-tap needs its own label.
     "&lt L_SYM SE_ADIA": {t: "Ä", h: "Symbols"}
+    # Left inner thumb: sticky Shift on tap, Symbols on hold.
+    "&LT_SK L_SYM LSHIFT": {t: "⇧", h: "Symbols", s: "sticky"}
     # Symbols+ layer-taps on Symbols: SE_LESS and SE_UNDER preprocess to US keycodes.
     "&HML_LT L_SYMP SE_LESS": {t: "<", h: "Symbols+"}
     "&HMR_LT L_SYMP SE_UNDER": {t: "_", h: "Symbols+"}
