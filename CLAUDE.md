@@ -83,7 +83,7 @@ Defined in `config/kibard.keymap`. Layer indices:
 | 12 | Mouse slow | left thumb hold (pos 30) on Mouse |
 | 13 | Workspace | `HML_LT L_WKSP Y` hold on Graphmod (pos 20); Ctrl+Alt+H and Ctrl+Alt+A at pos 12, 13 |
 
-`L_MAIN` always equals `L_GRAPHMOD` (layer 0); `&to L_MAIN` on the Numpad, Mouse, Navigate, Functions and BT layers is the way back. The only combo defined is `combo_esc`: positions `1+2` within 40 ms sends `ESC`, on the Graphmod layer only (on Alpha+ those keys are L and T).
+`L_MAIN` always equals `L_GRAPHMOD` (layer 0); `&to L_MAIN` on the Numpad, Mouse, Navigate, Functions and BT layers is the way back. The only combo defined is `combo_esc`: positions `1+2` within 40 ms sends `ESC`, on the Graphmod layer only (on Alpha+ those keys are L and T), and only after 150 ms with no other key press (`require-prior-idle-ms`), so W+D mid-word stay letters.
 
 ### Layer lock
 

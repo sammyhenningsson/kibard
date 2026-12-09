@@ -735,6 +735,8 @@
 
         combo_esc {
             timeout-ms = <40>;
+            // Mid-typing (within 150 ms of another key), W+D stay letters.
+            require-prior-idle-ms = <150>;
             key-positions = <1 2>;
             bindings = <&kp ESC>;
             // Base layer only: on Alpha+, 1+2 are L and T and roll inside words.
