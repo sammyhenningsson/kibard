@@ -230,7 +230,8 @@
         // keys Y and Z trade places, via a pair of adaptive keys pointing at
         // each other: [U, E, O] and [S, D, C]. The rest are one-way: HD -> HÅ,
         // HK -> HJ, GK -> GY, KC -> KE, KP -> KO, PK -> PO, PC -> PR, FC -> FL, FQ -> FJ,
-        // OQ -> OA, GW -> GS, KW -> KU, CW -> CH, NR -> NN, and C repeats L or M: LC -> LL, MC -> MM.
+        // OQ -> OA, GW -> GS, KW -> KU, CW -> CH, NR -> NN, and a few keys repeat the
+        // previous letter: LC -> LL, MC -> MM, EÖ -> EE.
         // After a capital I only, E types Space (`I am`); a lowercase i leaves E alone.
         // Esc K -> Esc . is the one rule with a non-letter trigger.
         // Output is a plain &kp: a rule only fires mid-word, where a hold is
@@ -326,6 +327,14 @@
             as_gw { trigger-keys = <AS_TRIGGER(G)>; bindings = <&kp S>; AS_GUARD };
             as_kw { trigger-keys = <AS_TRIGGER(K)>; bindings = <&kp U>; AS_GUARD };
             as_cw { trigger-keys = <AS_TRIGGER(C)>; bindings = <&kp H>; AS_GUARD };
+        };
+
+        AS_OO: AS_OO {
+            compatible = "zmk,behavior-adaptive-key";
+            #binding-cells = <0>;
+            bindings = <&HMR CTRL_ALT SE_OO>;
+
+            as_eoo { trigger-keys = <AS_TRIGGER(E)>; bindings = <&kp E>; AS_GUARD };
         };
 
 
@@ -757,7 +766,7 @@
                 //├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤
                     &HML_LT L_MOUSE N &AS_R             &HML LCTRL T      &HML LALT S       &lt L_VIM B                              &lt L_VIM V       &HMR LALT H       &HMR RCTRL A      &AS_E             &HMR RGUI I
                 //├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤
-                    &HML_LT L_WKSP Y  &AS_P             &lt L_SYM M       &AS_C             &kp COMMA                                &kp DOT           &kp L             &lt L_SYM SE_ADIA &AS_K             &HMR CTRL_ALT SE_OO
+                    &HML_LT L_WKSP Y  &AS_P             &lt L_SYM M       &AS_C             &kp COMMA                                &kp DOT           &kp L             &lt L_SYM SE_ADIA &AS_K             &AS_OO
                 //╰─────────────────┴─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┴─────────────────╯
                                                                           &LT_SPC L_NUM SPACE  &LT_SK L_SYM LSHIFT                   &LT_TH L_NAV RET  &LT_TH L_ALPHAP TAB
                 //                                                      ╰─────────────────┴─────────────────╯                      ╰─────────────────┴─────────────────╯

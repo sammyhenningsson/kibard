@@ -150,8 +150,8 @@ expands one-argument `#define`s like this before reading bindings.
 (urob's `zmk-adaptive-key` module): right after the trigger, a key types a
 different letter. Two are swaps `[X, Y, Z]`, where right after X keys Y and Z
 trade places (a pair of adaptive keys pointing at each other): `[U, E, O]`
-and `[S, D, C]`. The rest are one-way: `HD → HÅ`, `HK → HJ`, `GK → GY`, `KC → KE`, `KP → KO`, `PK → PO`, `PC → PR`, `FC → FL`, `FQ → FJ`, `OQ → OA`, `GW → GS`, `KW → KU`, `CW → CH`, `NR → NN`, `Esc K → Esc .`, `Shift+I E → I␣` (only after a capital I), and C repeats L or M (`LC → LL`, `MC → MM`).
-They live on `AS_E`, `AS_R`, `AS_O`, `AS_D`, `AS_C`, `AS_Q`, `AS_P`, `AS_K` and `AS_W` (which keep their layer holds: Vim on P and K, BT on W). A rule fires only while typing: the
+and `[S, D, C]`. The rest are one-way: `HD → HÅ`, `HK → HJ`, `GK → GY`, `KC → KE`, `KP → KO`, `PK → PO`, `PC → PR`, `FC → FL`, `FQ → FJ`, `OQ → OA`, `GW → GS`, `KW → KU`, `CW → CH`, `NR → NN`, `Esc K → Esc .`, `Shift+I E → I␣` (only after a capital I), and a few keys repeat the previous letter (`LC → LL`, `MC → MM`, `EÖ → EE`).
+They live on `AS_E`, `AS_R`, `AS_O`, `AS_D`, `AS_C`, `AS_Q`, `AS_P`, `AS_K`, `AS_W` and `AS_OO` (which keep their holds: Vim on P and K, BT on W, Ctrl+Alt on Ö). A rule fires only while typing: the
 trigger must be pressed less than `AS_IDLE_MS` (400 ms) earlier, with no modifier
 other than Shift (`strict-modifiers` plus `LS`/`RS` triggers via `AS_TRIGGER`),
 so shortcuts like Ctrl+F don't trigger it. Adapted output is a plain `&kp` with
@@ -182,7 +182,7 @@ and a label in `tools/keymap-drawer.yaml`.
 
 ### Swedish key defines
 
-All `SE_*` macros at the top of `kibard.keymap` map Swedish characters and symbols to their positions on a Swedish keyboard layout (e.g. `SE_AA`, `SE_ADIA`, `SE_OO` for å, ä, ö). On the base layer ä and ö sit directly on keys (`SE_ADIA` at pos 27, `SE_OO` at pos 29); pos 9 is `&none`. Å lives on Alpha+ (`SE_AA` at pos 18, with Shift on hold), and on the base layer D types it right after H (`HD → HÅ`).
+All `SE_*` macros at the top of `kibard.keymap` map Swedish characters and symbols to their positions on a Swedish keyboard layout (e.g. `SE_AA`, `SE_ADIA`, `SE_OO` for å, ä, ö). On the base layer ä and ö sit directly on keys (`SE_ADIA` at pos 27, `SE_OO` at pos 29 via `AS_OO`); pos 9 is `&none`. Å lives on Alpha+ (`SE_AA` at pos 18, with Shift on hold), and on the base layer D types it right after H (`HD → HÅ`).
 
 `&caps_word` has its `continue-list` overridden with `SE_UNDER`/`SE_MINUS`, since
 the default `UNDERSCORE` is US `_` (Swedish `?`). Caps word shifts only A–Z
