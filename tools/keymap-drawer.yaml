@@ -45,7 +45,7 @@ parse_config:
     # CAP(k) keys: tap for the letter, hold for its capital.
     "CAP(J)": {t: "J", h: "⇧"}
     # SE_AA preprocesses to LEFT_BRACKET, so the home-row mod needs its own label.
-    "&HMR_SFT RSHIFT SE_AA": {t: "Å", h: "RSHIFT"}
+    "&HMR RSHIFT SE_AA": {t: "Å", h: "RSHIFT"}
     # MEH is LC(LS(LALT)): Ctrl+Shift on the Alt keycode, which keymap-drawer
     # draws as "Ctl+Sft+LALT" instead of recognizing it as Meh.
     "&HMR MEH F14": {t: F14, h: MEH}
@@ -53,7 +53,7 @@ parse_config:
     # preprocesses to SEMI.
     "&HMR CTRL_ALT SE_OO": {t: "Ö", h: "Ctrl+Alt"}
     # Numpad home-row mods on Swedish symbols, which preprocess to US keycodes.
-    "&HML_SFT LSHIFT SE_SLASH": {t: "/", h: "LSHIFT"}
+    "&HML LSHIFT SE_SLASH": {t: "/", h: "LSHIFT"}
     "&HML LCTRL SE_QUES": {t: "?", h: "LCTRL"}
     "&HML LALT SE_DQUOT": {t: "\"", h: "LALT"}
     # SE_ADIA preprocesses to APOS, so its Symbols layer-tap needs its own label.

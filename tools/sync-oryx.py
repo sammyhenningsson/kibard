@@ -280,7 +280,7 @@ KEYMAP = REPO / "config" / "kibard.keymap"
 # ZMK behaviours that are equivalent to a plainer form for comparison purposes:
 # the Kibard uses tuned hold-taps where Oryx has the stock QMK behaviour.
 EQUIVALENT = {
-    "HML": "mt", "HMR": "mt", "HML_SFT": "mt", "HMR_SFT": "mt",
+    "HML": "mt", "HMR": "mt",
     "NUM": "mt", "HML_LT": "lt", "HMR_LT": "lt",  # tuned home-row / numpad hold-taps
     "LT_TH": "lt", "LT_SPC": "lt", "LT_SK": "lt",  # thumb layer-taps
     # Adaptive keys on Graphmod: compare as the default binding.
