@@ -70,7 +70,7 @@ Defined in `config/kibard.keymap`. Layer indices:
 |---|------|-----------|
 | 0 | Graphmod (default) | base layer |
 | 1 | Symbols | M / Ä hold on Graphmod (`lt L_SYM`, pos 22, 27), or left inner thumb hold (`LT_SK L_SYM LSHIFT`, pos 31) |
-| 2 | Symbols+ | `HML_LT L_SYMP SE_LESS` / `HMR_LT L_SYMP SE_UNDER` hold on Symbols (ring fingers, pos 21, 28) |
+| 2 | Symbols+ | `HML_LT L_SYMP SE_AT` / `HMR_LT L_SYMP SE_PLUS` hold on Symbols (home-row pinkies, pos 10, 19) |
 | 3 | Numpad | left thumb hold (`LT_SPC L_NUM SPACE`, pos 30), or `to L_NUM` from Navigate |
 | 4 | Mouse | `HML_LT L_MOUSE N` hold (pos 10) |
 | 5 | Alpha+ | right thumb hold (`LT_TH L_ALPHAP TAB`, pos 33), or `lt L_ALPHAP N0` on Numpad (pos 33) |
@@ -134,9 +134,9 @@ overrides near the top of `kibard.keymap`; the two numbers are
 `HML` (left hand) and `HMR` (right hand) are `zmk,behavior-hold-tap` with `flavor = "balanced"`, `tapping-term-ms = 250`, `quick-tap-ms = 175`, `require-prior-idle-ms = 150`, `hold-trigger-on-release`, and positional `hold-trigger-key-positions`: the opposite hand plus all four thumbs, so a mod held with a thumb key (Space, Shift, Return, Tab or a thumb layer) fires without waiting out the tapping term. Rolling a home-row key into Space nested (Space released first) can therefore fire the mod; `require-prior-idle-ms` keeps that from happening mid-typing. Home row mod order, index→pinky (inner to outer): Alt / Ctrl / Shift.
 
 `HML_LT` is `HML` with `&mo` as the hold, used for N (pos 10) → Mouse and for
-`<` (pos 21) → Symbols+; since the thumbs are hold triggers, the mouse speed
-layers work right after it. `HMR_LT` is its right-hand mirror, used for `_`
-(pos 28) → Symbols+.
+`@` on Symbols (pos 10) → Symbols+; since the thumbs are hold triggers, the mouse speed
+layers work right after it. `HMR_LT` is its right-hand mirror, used for `+`
+on Symbols (pos 19) → Symbols+.
 
 `CAP(k)` (tap `k`, hold for `Shift+k`) is a plain time-based hold-tap on the
 `NUM` behavior, not a home-row mod: Alpha+ uses it for J, and for P inside `AK_P`. `tools/sync-oryx.py`
