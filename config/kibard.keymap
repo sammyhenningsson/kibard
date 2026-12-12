@@ -310,10 +310,10 @@
         };
 
 
-        // One-way adaptive keys on Alpha+: right after J, P, S, Å, F, M, Ö or V, a key
+        // One-way adaptive keys on Alpha+: right after J, P, S, Å, F, M, Ö, V or E, a key
         // on the same layer types the letter that usually follows, so the
         // thumb never has to let go of Alpha+. JT -> JU, PX -> PP, JS -> JO,
-        // SX -> SK, ÅX -> ÅE, ÅS -> ÅR, FD -> FÖ, MT -> MÖ, ÖS -> ÖR, VP -> VÄ, MS -> MC. FD and ÖS chain: F, then D
+        // SX -> SK, ÅX -> ÅE, ÅS -> ÅR, FD -> FÖ, MT -> MÖ, ÖS -> ÖR, VP -> VÄ, MS -> MC, EZ -> EE. FD and ÖS chain: F, then D
         // and S on Alpha+, types FÖR. Like the Graphmod ones, they only fire within
         // AS_IDLE_MS of the trigger; modifiers aren't checked.
         AK_X: AK_X {
@@ -367,6 +367,15 @@
 
             ak_mt { trigger-keys = <M>; bindings = <&kp SE_OO>; max-prior-idle-ms = <AS_IDLE_MS>; };
             ak_jt { trigger-keys = <J>; bindings = <&kp U>; max-prior-idle-ms = <AS_IDLE_MS>; };
+        };
+
+        // EZ -> EE: a second way to double E, to try against EÖ on Graphmod.
+        AK_Z: AK_Z {
+            compatible = "zmk,behavior-adaptive-key";
+            #binding-cells = <0>;
+            bindings = <&kp Z>;
+
+            ak_ez { trigger-keys = <E>; bindings = <&kp E>; max-prior-idle-ms = <AS_IDLE_MS>; };
         };
 
         // Right after ; the - key sends Enter, to end a line without leaving Alpha+.
@@ -809,7 +818,7 @@
             display-name = "Alpha+";
             bindings = <
                 //╭─────────────────┬─────────────────┬─────────────────┬─────────────────┬─────────────────╮                      ╭─────────────────┬─────────────────┬─────────────────┬─────────────────┬─────────────────╮
-                    &none             &kp L             &AK_D             &AK_F             &kp CAPS                                 &kp BSPC          &kp I             &kp Z             &kp E             &none
+                    &none             &kp L             &AK_D             &AK_F             &kp CAPS                                 &kp BSPC          &kp I             &AK_Z             &kp E             &none
                 //├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤
                     &HML LGUI N       &AK_S             &AK_T             &HML LALT Y       &kp V                                    &kp DEL           &AK_P             &AK_X             &HMR RSHIFT SE_AA &kp RET
                 //├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤
