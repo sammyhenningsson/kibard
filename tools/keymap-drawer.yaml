@@ -83,9 +83,9 @@ parse_config:
     "&AS_C": {t: "C", s: "S→D K→E F→L P→R LM×2"}
     "&AS_Q": {t: "Q", s: "F→J O→A"}
     "&AS_P": {t: "P", h: "Vim", s: "K→O"}
-    "&AS_K": {t: "K", h: "Vim", s: "H→J P→O G→Y ⎋→."}
+    "&AS_K": {t: "K", h: "Vim", s: "H→J P→O ⎋→."}
     "&AS_W": {t: "W", h: "BT", s: "G→S K→U C→H"}
-    "&AS_OO": {t: "Ö", h: "Ctrl+Alt", s: "E→E"}
+    "&AS_OO": {t: "Ö", h: "Ctrl+Alt", s: "⎋→-"}
     "&AK_P": {t: "P", h: "Sft+P", s: "V→Ä"}
     "&AK_X": {t: "X", h: "LCTRL", s: "P→P Å→E S→K"}
     "&AK_S": {t: "S", h: "LSHIFT", s: "Å/Ö→R J→O M→C"}

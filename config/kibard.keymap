@@ -201,11 +201,10 @@
         // Adaptive keys on Graphmod. Two are swaps [X, Y, Z]: right after X,
         // keys Y and Z trade places, via a pair of adaptive keys pointing at
         // each other: [U, E, O] and [S, D, C]. The rest are one-way: HD -> HÅ,
-        // HK -> HJ, GK -> GY, KC -> KE, KP -> KO, PK -> PO, PC -> PR, FC -> FL, FQ -> FJ,
-        // OQ -> OA, GW -> GS, KW -> KU, CW -> CH, NR -> NN, and a few keys repeat the
-        // previous letter: LC -> LL, MC -> MM, EÖ -> EE.
+        // HK -> HJ, KC -> KE, KP -> KO, PK -> PO, PC -> PR, FC -> FL, FQ -> FJ,
+        // OQ -> OA, GW -> GS, KW -> KU, CW -> CH, NR -> NN, and C repeats L or M: LC -> LL, MC -> MM.
         // After a capital I only, E types Space (`I am`); a lowercase i leaves E alone.
-        // Esc K -> Esc . is the one rule with a non-letter trigger.
+        // Esc K -> Esc . and Esc Ö -> Esc - are the rules with a non-letter trigger.
         // Output is a plain &kp: a rule only fires mid-word, where a hold is
         // unwanted.
         //
@@ -287,7 +286,6 @@
 
             as_hk { trigger-keys = <AS_TRIGGER(H)>; bindings = <&kp J>; AS_GUARD };
             as_pk { trigger-keys = <AS_TRIGGER(P)>; bindings = <&kp O>; AS_GUARD };
-            as_gk { trigger-keys = <AS_TRIGGER(G)>; bindings = <&kp Y>; AS_GUARD };
             as_esck { trigger-keys = <ESC>; bindings = <&kp DOT>; AS_GUARD };
         };
 
@@ -306,7 +304,7 @@
             #binding-cells = <0>;
             bindings = <&HMR CTRL_ALT SE_OO>;
 
-            as_eoo { trigger-keys = <AS_TRIGGER(E)>; bindings = <&kp E>; AS_GUARD };
+            as_escoo { trigger-keys = <ESC>; bindings = <&kp SE_MINUS>; AS_GUARD };
         };
 
 
@@ -369,7 +367,7 @@
             ak_jt { trigger-keys = <J>; bindings = <&kp U>; max-prior-idle-ms = <AS_IDLE_MS>; };
         };
 
-        // EZ -> EE: a second way to double E, to try against EÖ on Graphmod.
+        // EZ -> EE: double E without leaving Alpha+.
         AK_Z: AK_Z {
             compatible = "zmk,behavior-adaptive-key";
             #binding-cells = <0>;
