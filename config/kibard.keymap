@@ -202,7 +202,7 @@
         // keys Y and Z trade places, via a pair of adaptive keys pointing at
         // each other: [U, E, O] and [S, D, C]. The rest are one-way: HD -> HÅ,
         // HK -> HJ, KC -> KE, KP -> KO, PK -> PO, PC -> PR, FC -> FL, FQ -> FJ,
-        // OQ -> OA, GW -> GS, KW -> KU, CW -> CH, NR -> NN, and C repeats L or M: LC -> LL, MC -> MM.
+        // OQ -> OA, PV -> PP, GW -> GS, KW -> KU, CW -> CH, NR -> NN, and C repeats L or M: LC -> LL, MC -> MM.
         // After a capital I only, E types Space (`I am`); a lowercase i leaves E alone.
         // Esc K -> Esc . and Esc Ö -> Esc - are the rules with a non-letter trigger.
         // Output is a plain &kp: a rule only fires mid-word, where a hold is
@@ -289,6 +289,14 @@
             as_esck { trigger-keys = <ESC>; bindings = <&kp DOT>; AS_GUARD };
         };
 
+        AS_V: AS_V {
+            compatible = "zmk,behavior-adaptive-key";
+            #binding-cells = <0>;
+            bindings = <&lt L_VIM V>;
+
+            as_pv { trigger-keys = <AS_TRIGGER(P)>; bindings = <&kp P>; AS_GUARD };
+        };
+
         AS_W: AS_W {
             compatible = "zmk,behavior-adaptive-key";
             #binding-cells = <0>;
@@ -308,10 +316,10 @@
         };
 
 
-        // One-way adaptive keys on Alpha+: right after J, P, S, Å, F, M, Ö, V or E, a key
+        // One-way adaptive keys on Alpha+: right after J, P, S, Å, F, L, M, Ö, V or E, a key
         // on the same layer types the letter that usually follows, so the
         // thumb never has to let go of Alpha+. JT -> JU, PX -> PP, JS -> JO,
-        // SX -> SK, ÅX -> ÅE, ÅS -> ÅR, FD -> FÖ, MT -> MÖ, ÖS -> ÖR, VP -> VÄ, MS -> MC, EZ -> EE. FD and ÖS chain: F, then D
+        // SX -> SK, ÅX -> ÅE, ÅS -> ÅR, FD -> FÖ, LD -> LF, MT -> MÖ, ÖS -> ÖR, VP -> VÄ, MS -> MC, EZ -> EE. FD and ÖS chain: F, then D
         // and S on Alpha+, types FÖR. Like the Graphmod ones, they only fire within
         // AS_IDLE_MS of the trigger; modifiers aren't checked.
         AK_X: AK_X {
@@ -348,6 +356,7 @@
             bindings = <&kp D>;
 
             ak_fd { trigger-keys = <F>; bindings = <&kp SE_OO>; max-prior-idle-ms = <AS_IDLE_MS>; };
+            ak_ld { trigger-keys = <L>; bindings = <&kp F>; max-prior-idle-ms = <AS_IDLE_MS>; };
         };
 
         AK_F: AK_F {
@@ -743,7 +752,7 @@
                 //╭─────────────────┬─────────────────┬─────────────────┬─────────────────┬─────────────────╮                      ╭─────────────────┬─────────────────┬─────────────────┬─────────────────┬─────────────────╮
                     &none             &AS_W             &AS_D             &kp G             &AS_Q                                    &kp BSPC          &lt L_FUNC F      &AS_O             &lt L_BT U        &none
                 //├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤
-                    &HML_LT L_MOUSE N &AS_R             &HML LCTRL T      &HML LALT S       &lt L_VIM B                              &lt L_VIM V       &HMR LALT H       &HMR RCTRL A      &AS_E             &HMR RGUI I
+                    &HML_LT L_MOUSE N &AS_R             &HML LCTRL T      &HML LALT S       &lt L_VIM B                              &AS_V             &HMR LALT H       &HMR RCTRL A      &AS_E             &HMR RGUI I
                 //├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤
                     &HML_LT L_WKSP Y  &AS_P             &lt L_SYM M       &AS_C             &kp COMMA                                &kp DOT           &kp L             &lt L_SYM SE_ADIA &AS_K             &AS_OO
                 //╰─────────────────┴─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┴─────────────────╯

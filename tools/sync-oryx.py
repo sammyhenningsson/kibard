@@ -286,6 +286,7 @@ EQUIVALENT = {
     # Adaptive keys on Graphmod: compare as the default binding.
     "AS_E": "mt LSHIFT E", "AS_R": "mt LSHIFT R", "AS_O": "kp O", "AS_D": "kp D", "AS_C": "kp C",
     "AS_Q": "kp Q", "AS_P": "lt 7 P", "AS_K": "lt 7 K", "AS_W": "lt 9 W",
+    "AS_V": "lt 7 V",
     "AS_OO": "mt LC LALT SE_OO",
     # One-way adaptive keys on Alpha+: compare as the default binding.
     "AK_X": "mt LCTRL X", "AK_P": "mt LS(P) P", "AK_S": "mt LSHIFT S",
