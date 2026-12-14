@@ -201,7 +201,7 @@
         // Adaptive keys on Graphmod. Two are swaps [X, Y, Z]: right after X,
         // keys Y and Z trade places, via a pair of adaptive keys pointing at
         // each other: [U, E, O] and [S, D, C]. The rest are one-way: HD -> HÅ,
-        // HK -> HJ, KC -> KE, KP -> KO, PK -> PO, PC -> PR, FC -> FL, FQ -> FJ,
+        // HK -> HJ, KC -> KE, KP -> KO, PK -> PO, PC -> PR, FC -> FL, HC -> HL, FQ -> FJ,
         // OQ -> OA, PV -> PP, GW -> GS, KW -> KU, CW -> CH, NR -> NN, and C repeats L or M: LC -> LL, MC -> MM.
         // After a capital I only, E types Space (`I am`); a lowercase i leaves E alone.
         // Esc K -> Esc . and Esc Ö -> Esc - are the rules with a non-letter trigger.
@@ -257,6 +257,7 @@
             as_sc { trigger-keys = <AS_TRIGGER(S)>; bindings = <&kp D>; AS_GUARD };
             as_kc { trigger-keys = <AS_TRIGGER(K)>; bindings = <&kp E>; AS_GUARD };
             as_fc { trigger-keys = <AS_TRIGGER(F)>; bindings = <&kp L>; AS_GUARD };
+            as_hc { trigger-keys = <AS_TRIGGER(H)>; bindings = <&kp L>; AS_GUARD };
             as_lc { trigger-keys = <AS_TRIGGER(L)>; bindings = <&kp L>; AS_GUARD };
             as_mc { trigger-keys = <AS_TRIGGER(M)>; bindings = <&kp M>; AS_GUARD };
             as_pc { trigger-keys = <AS_TRIGGER(P)>; bindings = <&kp R>; AS_GUARD };

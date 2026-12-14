@@ -80,7 +80,7 @@ parse_config:
     "&AS_O": {t: "O", s: "U→E"}
     "&AS_R": {t: "R", h: "LSHIFT", s: "N→N"}
     "&AS_D": {t: "D", s: "S→C H→Å"}
-    "&AS_C": {t: "C", s: "S→D K→E F→L P→R LM×2"}
+    "&AS_C": {t: "C", s: "S→D K→E FH→L P→R LM×2"}
     "&AS_Q": {t: "Q", s: "F→J O→A"}
     "&AS_P": {t: "P", h: "Vim", s: "K→O"}
     "&AS_K": {t: "K", h: "Vim", s: "H→J P→O ⎋→."}
