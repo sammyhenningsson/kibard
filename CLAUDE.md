@@ -78,7 +78,7 @@ Defined in `config/kibard.keymap`. Layer indices:
 | 7 | Vim | `lt L_VIM B` / `AS_V` (`lt L_VIM V`) (pos 14, 15), or `AS_P` / `AS_K` hold on Graphmod (`lt L_VIM`, pos 21, 28) |
 | 8 | Functions | `to L_FUNC` from Navigate (pos 2) |
 | 9 | BT (Bluetooth/system) | `AS_W` (`lt L_BT W`) / `lt L_BT U` hold on Graphmod (pos 1, 8) |
-| 10 | Hex | `LT_TH L_HEX SE_PLUS` on Numpad (pos 19) |
+| 10 | Hex | `LT_TH L_HEX SE_PLUS` / `LT_TH L_HEX SE_POUND` hold on Numpad (pos 19, 14) |
 | 11 | Mouse fast | left thumb hold (pos 31) on Mouse |
 | 12 | Mouse slow | left thumb hold (pos 30) on Mouse |
 | 13 | Workspace | `HML_LT L_WKSP Y` hold on Graphmod (pos 20); Ctrl+Alt+H and Ctrl+Alt+A at pos 12, 13 |
