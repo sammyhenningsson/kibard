@@ -156,7 +156,7 @@ so shortcuts like Ctrl+F don't trigger it. Adapted output is a plain `&kp` with
 no home-row-mod or layer hold.
 
 `AK_*` are one-way adaptive keys on Alpha+ (layer 5): `JT → JU`, `PX → PP`, `JS → JO`, `SX → SK`, `ÅX → ÅE`,
-`ÅJ → ÅR`, `FD → FÖ`, `LA → LF`, `MA → MÖ`, `ÖG → ÖR`, `ÖS → ÖR`, `VP → VÄ`, `NS → NR`, `AY → AG`, `EZ → EE`, `EI → EU`. J, Å, X and Z live only on Alpha+, so these
+`ÅJ → ÅR`, `FD → FÖ`, `LA → LF`, `MA → MÖ`, `ÖG → ÖR`, `VP → VÄ`, `NS → NR`, `AY → AG`, `EZ → EE`, `EI → EU`. J, Å, X and Z live only on Alpha+, so these
 finish common bigrams without releasing the layer. `FD` and `ÖG` chain: base F,
 then D and G on Alpha+ (pos 22, 23), types `för`. J, A and Y sit on the home row
 (pos 11–13), and `AY → AG` makes `jag` an inward roll. J is under the ring

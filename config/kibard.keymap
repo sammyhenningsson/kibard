@@ -321,7 +321,7 @@
         // One-way adaptive keys on Alpha+: right after J, P, S, Å, F, L, M, Ö, V, N, A or E, a key
         // on the same layer types the letter that usually follows, so the
         // thumb never has to let go of Alpha+. JT -> JU, PX -> PP, JS -> JO,
-        // SX -> SK, ÅX -> ÅE, ÅJ -> ÅR, FD -> FÖ, LA -> LF, MA -> MÖ, ÖG -> ÖR, ÖS -> ÖR, VP -> VÄ,
+        // SX -> SK, ÅX -> ÅE, ÅJ -> ÅR, FD -> FÖ, LA -> LF, MA -> MÖ, ÖG -> ÖR, VP -> VÄ,
         // NS -> NR, AY -> AG, EZ -> EE, EI -> EU. FD and ÖG chain: F, then D and G on Alpha+,
         // types FÖR; J A Y types JAG along the home row. Like the Graphmod ones, they only
         // fire within AS_IDLE_MS of the trigger; modifiers aren't checked.
@@ -356,7 +356,6 @@
             #binding-cells = <0>;
             bindings = <&kp S>;
 
-            ak_oos { trigger-keys = <SE_OO>; bindings = <&kp R>; max-prior-idle-ms = <AS_IDLE_MS>; };
             ak_js { trigger-keys = <J>; bindings = <&kp O>; max-prior-idle-ms = <AS_IDLE_MS>; };
             ak_ns { trigger-keys = <N>; bindings = <&kp R>; max-prior-idle-ms = <AS_IDLE_MS>; };
         };
