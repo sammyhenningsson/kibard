@@ -148,7 +148,7 @@ expands one-argument `#define`s like this before reading bindings.
 (urob's `zmk-adaptive-key` module): right after the trigger, a key types a
 different letter. Two are swaps `[X, Y, Z]`, where right after X keys Y and Z
 trade places (a pair of adaptive keys pointing at each other): `[U, E, O]`
-and `[S, D, C]`. The rest are one-way: `HD → HÅ`, `HK → HJ`, `KC → KE`, `KP → KO`, `PK → PO`, `PC → PR`, `FC → FL`, `HC → HL`, `FQ → FJ`, `OQ → OA`, `PV → PP`, `GW → GS`, `KW → KU`, `CW → CH`, `NR → NN`, `Esc K → Esc .`, `Esc Ö → Esc -`, `Shift+I E → I␣` (only after a capital I), and C repeats L or M (`LC → LL`, `MC → MM`).
+and `[S, D, C]`. The rest are one-way: `HD → HÅ`, `HK → HJ`, `KC → KE`, `KP → KO`, `PK → PO`, `PC → PR`, `FC → FL`, `HC → HL`, `FQ → FJ`, `OQ → OA`, `PV → PP`, `GW → GS`, `KW → KU`, `CW → CH`, `UW → UK`, `NR → NN`, `Esc K → Esc .`, `Esc Ö → Esc -`, `Shift+I E → I␣` (only after a capital I), and C repeats L or M (`LC → LL`, `MC → MM`).
 They live on `AS_E`, `AS_R`, `AS_O`, `AS_D`, `AS_C`, `AS_Q`, `AS_P`, `AS_K`, `AS_V`, `AS_W` and `AS_OO` (which keep their holds: Vim on P, K and V, BT on W, Ctrl+Alt on Ö). A rule fires only while typing: the
 trigger must be pressed less than `AS_IDLE_MS` (400 ms) earlier, with no modifier
 other than Shift (`strict-modifiers` plus `LS`/`RS` triggers via `AS_TRIGGER`),
@@ -156,7 +156,7 @@ so shortcuts like Ctrl+F don't trigger it. Adapted output is a plain `&kp` with
 no home-row-mod or layer hold.
 
 `AK_*` are one-way adaptive keys on Alpha+ (layer 5): `JT → JU`, `PX → PP`, `JS → JO`, `SX → SK`, `ÅX → ÅE`,
-`ÅS → ÅR`, `FD → FÖ`, `LD → LF`, `MT → MÖ`, `ÖS → ÖR`, `VP → VÄ`, `MS → MC`, `OF → OR`, `EZ → EE`. J, Å, X and Z live only on Alpha+, so these
+`ÅS → ÅR`, `FD → FÖ`, `LD → LF`, `MT → MÖ`, `ÖS → ÖR`, `VP → VÄ`, `MS → MC`, `NS → NR`, `OF → OR`, `EZ → EE`, `EI → EU`. J, Å, X and Z live only on Alpha+, so these
 finish common bigrams without releasing the layer. `FD` and `ÖS` chain: base F,
 then D and S on Alpha+, types `för`. Like the `AS_*` keys, they fire only within
 `AS_IDLE_MS` of the trigger, but without `strict-modifiers`. Only Alpha+'s S changes; the base-layer S doesn't

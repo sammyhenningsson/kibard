@@ -306,6 +306,7 @@
             as_gw { trigger-keys = <AS_TRIGGER(G)>; bindings = <&kp S>; AS_GUARD };
             as_kw { trigger-keys = <AS_TRIGGER(K)>; bindings = <&kp U>; AS_GUARD };
             as_cw { trigger-keys = <AS_TRIGGER(C)>; bindings = <&kp H>; AS_GUARD };
+            as_uw { trigger-keys = <AS_TRIGGER(U)>; bindings = <&kp K>; AS_GUARD };
         };
 
         AS_OO: AS_OO {
@@ -317,10 +318,10 @@
         };
 
 
-        // One-way adaptive keys on Alpha+: right after J, P, S, Å, F, L, M, Ö, V or E, a key
+        // One-way adaptive keys on Alpha+: right after J, P, S, Å, F, L, M, Ö, V, N or E, a key
         // on the same layer types the letter that usually follows, so the
         // thumb never has to let go of Alpha+. JT -> JU, PX -> PP, JS -> JO,
-        // SX -> SK, ÅX -> ÅE, ÅS -> ÅR, FD -> FÖ, LD -> LF, MT -> MÖ, ÖS -> ÖR, VP -> VÄ, MS -> MC, EZ -> EE. FD and ÖS chain: F, then D
+        // SX -> SK, ÅX -> ÅE, ÅS -> ÅR, FD -> FÖ, LD -> LF, MT -> MÖ, ÖS -> ÖR, VP -> VÄ, MS -> MC, NS -> NR, EZ -> EE, EI -> EU. FD and ÖS chain: F, then D
         // and S on Alpha+, types FÖR. Like the Graphmod ones, they only fire within
         // AS_IDLE_MS of the trigger; modifiers aren't checked.
         AK_X: AK_X {
@@ -349,6 +350,7 @@
             ak_aas { trigger-keys = <SE_AA SE_OO>; bindings = <&kp R>; max-prior-idle-ms = <AS_IDLE_MS>; };
             ak_js { trigger-keys = <J>; bindings = <&kp O>; max-prior-idle-ms = <AS_IDLE_MS>; };
             ak_ms { trigger-keys = <M>; bindings = <&kp C>; max-prior-idle-ms = <AS_IDLE_MS>; };
+            ak_ns { trigger-keys = <N>; bindings = <&kp R>; max-prior-idle-ms = <AS_IDLE_MS>; };
         };
 
         AK_D: AK_D {
@@ -384,6 +386,14 @@
             bindings = <&kp Z>;
 
             ak_ez { trigger-keys = <E>; bindings = <&kp E>; max-prior-idle-ms = <AS_IDLE_MS>; };
+        };
+
+        AK_I: AK_I {
+            compatible = "zmk,behavior-adaptive-key";
+            #binding-cells = <0>;
+            bindings = <&kp I>;
+
+            ak_ei { trigger-keys = <E>; bindings = <&kp U>; max-prior-idle-ms = <AS_IDLE_MS>; };
         };
 
         // Right after ; the - key sends Enter, to end a line without leaving Alpha+.
@@ -826,7 +836,7 @@
             display-name = "Alpha+";
             bindings = <
                 //╭─────────────────┬─────────────────┬─────────────────┬─────────────────┬─────────────────╮                      ╭─────────────────┬─────────────────┬─────────────────┬─────────────────┬─────────────────╮
-                    &none             &kp L             &AK_D             &AK_F             &kp CAPS                                 &kp BSPC          &kp I             &AK_Z             &kp E             &none
+                    &none             &kp L             &AK_D             &AK_F             &kp CAPS                                 &kp BSPC          &AK_I             &AK_Z             &kp E             &none
                 //├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤
                     &HML LGUI N       &AK_S             &AK_T             &HML LALT Y       &kp V                                    &kp DEL           &AK_P             &AK_X             &HMR RSHIFT SE_AA &kp RET
                 //├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤
