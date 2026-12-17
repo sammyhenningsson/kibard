@@ -83,7 +83,7 @@ Defined in `config/kibard.keymap`. Layer indices:
 | 12 | Mouse slow | left thumb hold (pos 30) on Mouse |
 | 13 | Workspace | `HML_LT L_WKSP Y` hold on Graphmod (pos 20); Ctrl+Alt+H and Ctrl+Alt+A at pos 12, 13 |
 
-`L_MAIN` always equals `L_GRAPHMOD` (layer 0); `&to L_MAIN` on the Numpad, Mouse, Navigate, Functions and BT layers is the way back. The only combo defined is `combo_esc`: positions `1+2` within 40 ms sends `ESC`, on the Graphmod layer only (on Alpha+ those keys are L and T), and only after 150 ms with no other key press (`require-prior-idle-ms`), so W+D mid-word stay letters.
+`L_MAIN` always equals `L_GRAPHMOD` (layer 0); `&to L_MAIN` on the Numpad, Mouse, Navigate, Functions and BT layers is the way back. The only combo defined is `combo_esc`: positions `1+2` within 40 ms sends `ESC`, on the Graphmod layer only (on Alpha+ those keys are V and T), and only after 150 ms with no other key press (`require-prior-idle-ms`), so W+D mid-word stay letters.
 
 ### Layer lock
 
@@ -139,7 +139,7 @@ layers work right after it. `HMR_LT` is its right-hand mirror, used for `+`
 on Symbols (pos 19) → Symbols+.
 
 `CAP(k)` (tap `k`, hold for `Shift+k`) is a plain time-based hold-tap on the
-`NUM` behavior, not a home-row mod: Alpha+ uses it for J, and for P inside `AK_P`. `tools/sync-oryx.py`
+`NUM` behavior, not a home-row mod: Alpha+ uses it for J inside `AK_J`, and for P inside `AK_P`. `tools/sync-oryx.py`
 expands one-argument `#define`s like this before reading bindings.
 
 ### Adaptive keys
@@ -156,9 +156,11 @@ so shortcuts like Ctrl+F don't trigger it. Adapted output is a plain `&kp` with
 no home-row-mod or layer hold.
 
 `AK_*` are one-way adaptive keys on Alpha+ (layer 5): `JT → JU`, `PX → PP`, `JS → JO`, `SX → SK`, `ÅX → ÅE`,
-`ÅS → ÅR`, `FD → FÖ`, `LD → LF`, `MT → MÖ`, `ÖS → ÖR`, `VP → VÄ`, `MS → MC`, `NS → NR`, `OF → OR`, `EZ → EE`, `EI → EU`. J, Å, X and Z live only on Alpha+, so these
-finish common bigrams without releasing the layer. `FD` and `ÖS` chain: base F,
-then D and S on Alpha+, types `för`. Like the `AS_*` keys, they fire only within
+`ÅJ → ÅR`, `FD → FÖ`, `LA → LF`, `MA → MÖ`, `ÖG → ÖR`, `ÖS → ÖR`, `VP → VÄ`, `NS → NR`, `AY → AG`, `EZ → EE`, `EI → EU`. J, Å, X and Z live only on Alpha+, so these
+finish common bigrams without releasing the layer. `FD` and `ÖG` chain: base F,
+then D and G on Alpha+ (pos 22, 23), types `för`. J, A and Y sit on the home row
+(pos 11–13), and `AY → AG` makes `jag` an inward roll. J is under the ring
+finger with V and F (Graphmod F is on the right hand), so LJ and SJ don't share a finger. Like the `AS_*` keys, they fire only within
 `AS_IDLE_MS` of the trigger, but without `strict-modifiers`. Only Alpha+'s S changes; the base-layer S doesn't
 (`låst`, `påse`, `hans`).
 

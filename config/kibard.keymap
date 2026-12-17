@@ -318,12 +318,13 @@
         };
 
 
-        // One-way adaptive keys on Alpha+: right after J, P, S, Å, F, L, M, Ö, V, N or E, a key
+        // One-way adaptive keys on Alpha+: right after J, P, S, Å, F, L, M, Ö, V, N, A or E, a key
         // on the same layer types the letter that usually follows, so the
         // thumb never has to let go of Alpha+. JT -> JU, PX -> PP, JS -> JO,
-        // SX -> SK, ÅX -> ÅE, ÅS -> ÅR, FD -> FÖ, LD -> LF, MT -> MÖ, ÖS -> ÖR, VP -> VÄ, MS -> MC, NS -> NR, EZ -> EE, EI -> EU. FD and ÖS chain: F, then D
-        // and S on Alpha+, types FÖR. Like the Graphmod ones, they only fire within
-        // AS_IDLE_MS of the trigger; modifiers aren't checked.
+        // SX -> SK, ÅX -> ÅE, ÅJ -> ÅR, FD -> FÖ, LA -> LF, MA -> MÖ, ÖG -> ÖR, ÖS -> ÖR, VP -> VÄ,
+        // NS -> NR, AY -> AG, EZ -> EE, EI -> EU. FD and ÖG chain: F, then D and G on Alpha+,
+        // types FÖR; J A Y types JAG along the home row. Like the Graphmod ones, they only
+        // fire within AS_IDLE_MS of the trigger; modifiers aren't checked.
         AK_X: AK_X {
             compatible = "zmk,behavior-adaptive-key";
             #binding-cells = <0>;
@@ -342,14 +343,21 @@
             ak_vp { trigger-keys = <V>; bindings = <&kp SE_ADIA>; max-prior-idle-ms = <AS_IDLE_MS>; };
         };
 
+        AK_J: AK_J {
+            compatible = "zmk,behavior-adaptive-key";
+            #binding-cells = <0>;
+            bindings = <CAP(J)>;
+
+            ak_aaj { trigger-keys = <SE_AA>; bindings = <&kp R>; max-prior-idle-ms = <AS_IDLE_MS>; };
+        };
+
         AK_S: AK_S {
             compatible = "zmk,behavior-adaptive-key";
             #binding-cells = <0>;
-            bindings = <&HML LSHIFT S>;
+            bindings = <&kp S>;
 
-            ak_aas { trigger-keys = <SE_AA SE_OO>; bindings = <&kp R>; max-prior-idle-ms = <AS_IDLE_MS>; };
+            ak_oos { trigger-keys = <SE_OO>; bindings = <&kp R>; max-prior-idle-ms = <AS_IDLE_MS>; };
             ak_js { trigger-keys = <J>; bindings = <&kp O>; max-prior-idle-ms = <AS_IDLE_MS>; };
-            ak_ms { trigger-keys = <M>; bindings = <&kp C>; max-prior-idle-ms = <AS_IDLE_MS>; };
             ak_ns { trigger-keys = <N>; bindings = <&kp R>; max-prior-idle-ms = <AS_IDLE_MS>; };
         };
 
@@ -359,24 +367,39 @@
             bindings = <&kp D>;
 
             ak_fd { trigger-keys = <F>; bindings = <&kp SE_OO>; max-prior-idle-ms = <AS_IDLE_MS>; };
-            ak_ld { trigger-keys = <L>; bindings = <&kp F>; max-prior-idle-ms = <AS_IDLE_MS>; };
         };
 
-        AK_F: AK_F {
+        AK_G: AK_G {
             compatible = "zmk,behavior-adaptive-key";
             #binding-cells = <0>;
-            bindings = <&kp F>;
+            bindings = <&kp G>;
 
-            ak_of { trigger-keys = <O>; bindings = <&kp R>; max-prior-idle-ms = <AS_IDLE_MS>; };
+            ak_oog { trigger-keys = <SE_OO>; bindings = <&kp R>; max-prior-idle-ms = <AS_IDLE_MS>; };
         };
 
         AK_T: AK_T {
             compatible = "zmk,behavior-adaptive-key";
             #binding-cells = <0>;
-            bindings = <&HML LCTRL T>;
+            bindings = <&kp T>;
 
-            ak_mt { trigger-keys = <M>; bindings = <&kp SE_OO>; max-prior-idle-ms = <AS_IDLE_MS>; };
             ak_jt { trigger-keys = <J>; bindings = <&kp U>; max-prior-idle-ms = <AS_IDLE_MS>; };
+        };
+
+        AK_A: AK_A {
+            compatible = "zmk,behavior-adaptive-key";
+            #binding-cells = <0>;
+            bindings = <&HML LCTRL A>;
+
+            ak_ma { trigger-keys = <M>; bindings = <&kp SE_OO>; max-prior-idle-ms = <AS_IDLE_MS>; };
+            ak_la { trigger-keys = <L>; bindings = <&kp F>; max-prior-idle-ms = <AS_IDLE_MS>; };
+        };
+
+        AK_Y: AK_Y {
+            compatible = "zmk,behavior-adaptive-key";
+            #binding-cells = <0>;
+            bindings = <&HML LALT Y>;
+
+            ak_ay { trigger-keys = <A>; bindings = <&kp G>; max-prior-idle-ms = <AS_IDLE_MS>; };
         };
 
         // EZ -> EE: double E without leaving Alpha+.
@@ -836,11 +859,11 @@
             display-name = "Alpha+";
             bindings = <
                 //╭─────────────────┬─────────────────┬─────────────────┬─────────────────┬─────────────────╮                      ╭─────────────────┬─────────────────┬─────────────────┬─────────────────┬─────────────────╮
-                    &none             &kp L             &AK_D             &AK_F             &kp CAPS                                 &kp BSPC          &AK_I             &AK_Z             &kp E             &none
+                    &none             &kp V             &AK_T             &AK_S             &kp CAPS                                 &kp BSPC          &AK_I             &AK_Z             &kp E             &none
                 //├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤
-                    &HML LGUI N       &AK_S             &AK_T             &HML LALT Y       &kp V                                    &kp DEL           &AK_P             &AK_X             &HMR RSHIFT SE_AA &kp RET
+                    &HML LGUI N       &AK_J             &AK_A             &AK_Y             &kp L                                    &kp DEL           &AK_P             &AK_X             &HMR RSHIFT SE_AA &kp RET
                 //├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤
-                    &kp B             &kp G             &kp A             CAP(J)            &kp PRINTSCREEN                          &none             &kp SE_SEMI       &AK_MINUS         &kp SE_UNDER      &kp SE_COLON
+                    &kp B             &kp F             &AK_D             &AK_G             &kp PRINTSCREEN                          &none             &kp SE_SEMI       &AK_MINUS         &kp SE_UNDER      &kp SE_COLON
                 //╰─────────────────┴─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┴─────────────────╯
                                                                           &trans            &caps_word                               &trans            &trans
                 //                                                      ╰─────────────────┴─────────────────╯                      ╰─────────────────┴─────────────────╯
