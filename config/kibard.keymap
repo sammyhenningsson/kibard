@@ -349,6 +349,7 @@
             bindings = <CAP(P)>;
 
             ak_vp { trigger-keys = <V>; bindings = <&kp SE_ADIA>; max-prior-idle-ms = <AS_IDLE_MS>; };
+            ak_aap { trigger-keys = <SE_AA>; bindings = <&kp K>; max-prior-idle-ms = <AS_IDLE_MS>; };
         };
 
         AK_J: AK_J {
