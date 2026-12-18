@@ -138,9 +138,10 @@ overrides near the top of `kibard.keymap`; the two numbers are
 layers work right after it. `HMR_LT` is its right-hand mirror, used for `+`
 on Symbols (pos 19) → Symbols+.
 
-`CAP(k)` (tap `k`, hold for `Shift+k`) is a plain time-based hold-tap on the
-`NUM` behavior, not a home-row mod: Alpha+ uses it for J inside `AK_J`, and for P inside `AK_P`. `tools/sync-oryx.py`
-expands one-argument `#define`s like this before reading bindings.
+Alpha+ has the same home row mods as Graphmod: Shift on J (pos 11, inside
+`AK_J`), Ctrl on A, Alt on Y, Alt on P (pos 16, inside `AK_P`), Ctrl on X and
+Shift on Å. `tools/sync-oryx.py` expands one-argument `#define`s before reading
+bindings.
 
 ### Adaptive keys
 

@@ -159,11 +159,6 @@
             require-prior-idle-ms = <150>;
             flavor = "tap-preferred";
         };
-// CAP(k): tap for k, hold for Shift+k. Uses NUM, not a home-row mod: the
-// hold is a capital letter, so only hold time should decide, not what the
-// other hand presses.
-#define CAP(k) &NUM LS(k) k
-
         LT_TH: LT_TH {
             compatible = "zmk,behavior-hold-tap";
             bindings = <&mo>, <&kp>;
@@ -346,7 +341,7 @@
         AK_P: AK_P {
             compatible = "zmk,behavior-adaptive-key";
             #binding-cells = <0>;
-            bindings = <CAP(P)>;
+            bindings = <&HMR LALT P>;
 
             ak_vp { trigger-keys = <V>; bindings = <&kp SE_ADIA>; max-prior-idle-ms = <AS_IDLE_MS>; };
             ak_aap { trigger-keys = <SE_AA>; bindings = <&kp K>; max-prior-idle-ms = <AS_IDLE_MS>; };
@@ -355,7 +350,7 @@
         AK_J: AK_J {
             compatible = "zmk,behavior-adaptive-key";
             #binding-cells = <0>;
-            bindings = <CAP(J)>;
+            bindings = <&HML LSHIFT J>;
 
             ak_aaj { trigger-keys = <SE_AA>; bindings = <&kp R>; max-prior-idle-ms = <AS_IDLE_MS>; };
         };

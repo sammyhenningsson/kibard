@@ -289,7 +289,7 @@ EQUIVALENT = {
     "AS_V": "lt 7 V",
     "AS_OO": "mt LC LALT SE_OO",
     # One-way adaptive keys on Alpha+: compare as the default binding.
-    "AK_X": "mt LCTRL X", "AK_P": "mt LS(P) P", "AK_J": "mt LS(J) J", "AK_S": "kp S",
+    "AK_X": "mt LCTRL X", "AK_P": "mt LALT P", "AK_J": "mt LSHIFT J", "AK_S": "kp S",
     "AK_D": "kp D", "AK_G": "kp G", "AK_T": "kp T", "AK_A": "mt LCTRL A", "AK_Y": "mt LALT Y",
     "AK_Z": "kp Z", "AK_I": "kp I",
     # Contraction adaptive keys on Symbols.
@@ -303,7 +303,7 @@ EQUIVALENT = {
 def parse_keymap(path=KEYMAP):
     """{zmk layer index: [34 binding strings]} from config/kibard.keymap."""
     text = re.sub(r"//[^\n]*", "", path.read_text())
-    # Expand one-argument macros like CAP(k) -> &NUM LS(k) k, so each binding
+    # Expand one-argument macros like FOO(k) -> &bar LS(k) k, so each binding
     # still starts with "&" when split into tokens below.
     for name, param, body in re.findall(
             r"^#define\s+(\w+)\((\w+)\)\s+(.+?)\s*$", text, re.M):

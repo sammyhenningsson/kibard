@@ -42,8 +42,6 @@ parse_config:
     "&kp SE_ADIA": "Ä"
     "&kp SE_AA": "Å"
     "&kp SE_OO": "Ö"
-    # CAP(k) keys: tap for the letter, hold for its capital.
-    "CAP(J)": {t: "J", h: "⇧"}
     # SE_AA preprocesses to LEFT_BRACKET, so the home-row mod needs its own label.
     "&HMR RSHIFT SE_AA": {t: "Å", h: "RSHIFT"}
     # MEH is LC(LS(LALT)): Ctrl+Shift on the Alt keycode, which keymap-drawer
@@ -88,9 +86,9 @@ parse_config:
     "&AS_W": {t: "W", h: "BT", s: "G→S K→U C→H U→K"}
     "&AS_V": {t: "V", h: "Vim", s: "P→P"}
     "&AS_OO": {t: "Ö", h: "Ctrl+Alt", s: "⎋→-"}
-    "&AK_P": {t: "P", h: "Sft+P", s: "V→Ä Å→K"}
+    "&AK_P": {t: "P", h: "LALT", s: "V→Ä Å→K"}
     "&AK_X": {t: "X", h: "LCTRL", s: "P→P Å→E S→K"}
-    "&AK_J": {t: "J", h: "Sft+J", s: "Å→R"}
+    "&AK_J": {t: "J", h: "LSHIFT", s: "Å→R"}
     "&AK_S": {t: "S", s: "N→R J→O"}
     "&AK_D": {t: "D", s: "F→Ö"}
     "&AK_G": {t: "G", s: "Ö→R"}
