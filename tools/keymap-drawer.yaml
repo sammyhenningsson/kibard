@@ -75,9 +75,9 @@ parse_config:
     "&approx": "≈"
     # Adaptive keys: the shifted legend reads "after X, this key types Y".
     "&AS_E": {t: "E", h: "RSHIFT", s: "U→O ⇧I→␣"}
+    "&AS_H": {t: "H", h: "LALT", s: "R→J"}
     "&AS_O": {t: "O", s: "U→E"}
     "&AS_R": {t: "R", h: "LSHIFT", s: "N→N"}
-    "&AS_H": {t: "H", h: "LALT", s: "R→J"}
     "&AS_D": {t: "D", s: "S→C H→Å"}
     "&AS_C": {t: "C", s: "S→D K→E FH→L P→R LM×2"}
     "&AS_Q": {t: "Q", s: "F→J O→A"}
@@ -86,14 +86,13 @@ parse_config:
     "&AS_W": {t: "W", h: "BT", s: "G→S K→U C→H U→K B→J"}
     "&AS_OO": {t: "Ö", h: "Ctrl+Alt", s: "⎋→-"}
     "&AK_P": {t: "P", h: "LALT", s: "V→Ä Å→K"}
-    "&AK_X": {t: "X", h: "LCTRL", s: "P→P Å→E S→K"}
-    "&AK_S": {t: "S", s: "N→R J→O T→J"}
+    "&AK_X": {t: "X", h: "LCTRL", s: "P→P Å→E S→K J→U"}
+    "&AK_S": {t: "S", s: "T→J"}
     "&AK_D": {t: "D", s: "F→Ö G→Y"}
     "&AK_G": {t: "G", s: "Ö→R D→J"}
-    "&AK_T": {t: "T", s: "J→U"}
     "&AK_R": {t: "R", h: "LSHIFT", s: "L→F M→Ö A→G"}
     "&AK_Y": {t: "Y", h: "LALT", s: "J→A"}
-    "&AK_Z": {t: "Z", s: "E→E"}
+    "&AK_Z": {t: "Z", s: "E→E J→O"}
     "&AK_I": {t: "I", s: "E→U"}
     "&AK_MINUS": {t: "-", s: ";→⏎"}
     "&AK_LPAR": {t: "(", h: "LALT", s: "'→T"}
