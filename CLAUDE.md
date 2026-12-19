@@ -83,7 +83,7 @@ Defined in `config/kibard.keymap`. Layer indices:
 | 12 | Mouse slow | left thumb hold (pos 30) on Mouse |
 | 13 | Workspace | `HML_LT L_WKSP Y` hold on Graphmod (pos 20); Ctrl+Alt+H and Ctrl+Alt+A at pos 12, 13 |
 
-`L_MAIN` always equals `L_GRAPHMOD` (layer 0); `&to L_MAIN` on the Numpad, Mouse, Navigate, Functions and BT layers is the way back. The only combo defined is `combo_esc`: positions `1+2` within 40 ms sends `ESC`, on the Graphmod layer only (on Alpha+ those keys are V and T), and only after 150 ms with no other key press (`require-prior-idle-ms`), so W+D mid-word stay letters.
+`L_MAIN` always equals `L_GRAPHMOD` (layer 0); `&to L_MAIN` on the Numpad, Mouse, Navigate, Functions and BT layers is the way back. The only combo defined is `combo_esc`: positions `1+2` within 40 ms sends `ESC`, on the Graphmod layer only (on Alpha+ those keys are T and K), and only after 150 ms with no other key press (`require-prior-idle-ms`), so W+D mid-word stay letters.
 
 ### Layer lock
 
@@ -156,16 +156,15 @@ other than Shift (`strict-modifiers` plus `LS`/`RS` triggers via `AS_TRIGGER`),
 so shortcuts like Ctrl+F don't trigger it. Adapted output is a plain `&kp` with
 no home-row-mod or layer hold.
 
-`AK_*` are one-way adaptive keys on Alpha+ (layer 5): `JX → JU`, `JZ → JO`, `PX → PP`, `SX → SK`, `ÅX → ÅE`,
-`ÅP → ÅK`, `FD → FÖ`, `ÖG → ÖR`, `VP → VÄ`, `TS → TJ`, `DG → DJ`, `GD → GY`, `JY → JA`, `LR → LF`, `MR → MÖ`, `AR → AG`, `RL → RR`, `EZ → EE`, `EI → EU`. J, Å, X and Z live only on Alpha+, so these
+`AK_*` are one-way adaptive keys on Alpha+ (layer 5): `JX → JU`, `JZ → JO`, `KX → KU`, `KZ → KO`, `PX → PP`, `SX → SK`, `ÅX → ÅE`,
+`ÅP → ÅK`, `FD → FÖ`, `ÖG → ÖR`, `VP → VÄ`, `TK → TV`, `DG → DJ`, `GD → GY`, `JY → JA`, `LR → LF`, `MR → MÖ`, `AR → AG`, `RL → RR`, `EZ → EE`, `EI → EU`. J, Å, X and Z live only on Alpha+, so these
 finish common bigrams without releasing the layer. `FD` and `ÖG` chain: base F,
 then D and G on Alpha+ (pos 22, 23), types `för`. J sits on the home row under
-the middle finger (pos 12), the finger that types T and D on both layers, so
-`TS → TJ` and `DG → DJ` put `tj` and `dj` on the index finger. A is not on Alpha+:
-`JY → JA` types it after J, and `AR → AG` then types G, so J Y R
-is `jag`, a roll from middle to index to ring finger. Like the `AS_*` keys, they fire only within
-`AS_IDLE_MS` of the trigger, but without `strict-modifiers`. Only Alpha+'s S changes; the base-layer S doesn't
-(`its`, `bits`).
+the middle finger (pos 12), with K above it and D below it, so `DG → DJ` puts
+`dj` on the index finger. Neither V nor A is on Alpha+: `TK → TV` types V after
+T, and `JY → JA` types A after J. `AR → AG` then types G, so J Y R is `jag`, a
+roll from middle to index to ring finger. Like the `AS_*` keys, they fire only
+within `AS_IDLE_MS` of the trigger, but without `strict-modifiers`.
 
 `AK_LPAR`, `AK_RPAR`, `AK_EQUAL`, `AK_LBRACE` and `AK_RBRACE` do the same on Symbols, for
 contractions: right after `'`, `(` types T, `)` types S, `=` types V, `{`
