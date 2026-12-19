@@ -306,11 +306,11 @@
         };
 
 
-        // One-way adaptive keys on Alpha+: right after J, P, S, Å, F, Ö, V, T, D, G, L, M, A or E, a key
+        // One-way adaptive keys on Alpha+: right after J, P, S, Å, F, Ö, V, T, D, G, L, M, A, R or E, a key
         // on the same layer types the letter that usually follows, so the
         // thumb never has to let go of Alpha+. JX -> JU, JZ -> JO, PX -> PP,
         // SX -> SK, ÅX -> ÅE, ÅP -> ÅK, FD -> FÖ, ÖG -> ÖR, VP -> VÄ,
-        // TS -> TJ, DG -> DJ, GD -> GY, JY -> JA, LR -> LF, MR -> MÖ, AR -> AG, EZ -> EE,
+        // TS -> TJ, DG -> DJ, GD -> GY, JY -> JA, LR -> LF, MR -> MÖ, AR -> AG, RL -> RR, EZ -> EE,
         // EI -> EU. FD and ÖG chain: F, then D and G on Alpha+, types FÖR; J Y R types JAG. T, D and J share the
         // middle finger, hence TS -> TJ and DG -> DJ. Like the Graphmod ones, they only
         // fire within AS_IDLE_MS of the trigger; modifiers aren't checked.
@@ -368,6 +368,14 @@
             ak_lr { trigger-keys = <L>; bindings = <&kp F>; max-prior-idle-ms = <AS_IDLE_MS>; };
             ak_mr { trigger-keys = <M>; bindings = <&kp SE_OO>; max-prior-idle-ms = <AS_IDLE_MS>; };
             ak_ar { trigger-keys = <A>; bindings = <&kp G>; max-prior-idle-ms = <AS_IDLE_MS>; };
+        };
+
+        AK_L: AK_L {
+            compatible = "zmk,behavior-adaptive-key";
+            #binding-cells = <0>;
+            bindings = <&kp L>;
+
+            ak_rl { trigger-keys = <R>; bindings = <&kp R>; max-prior-idle-ms = <AS_IDLE_MS>; };
         };
 
         AK_Y: AK_Y {
@@ -838,7 +846,7 @@
                 //╭─────────────────┬─────────────────┬─────────────────┬─────────────────┬─────────────────╮                      ╭─────────────────┬─────────────────┬─────────────────┬─────────────────┬─────────────────╮
                     &none             &kp V             &kp T             &AK_S             &kp CAPS                                 &kp BSPC          &AK_I             &AK_Z             &kp E             &none
                 //├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤
-                    &HML LGUI N       &AK_R             &HML LCTRL J      &AK_Y             &kp L                                    &kp DEL           &AK_P             &AK_X             &HMR RSHIFT SE_AA &kp RET
+                    &HML LGUI N       &AK_R             &HML LCTRL J      &AK_Y             &AK_L                                    &kp DEL           &AK_P             &AK_X             &HMR RSHIFT SE_AA &kp RET
                 //├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤
                     &kp B             &kp F             &AK_D             &AK_G             &kp PRINTSCREEN                          &none             &kp SE_SEMI       &AK_MINUS         &kp SE_UNDER      &kp SE_COLON
                 //╰─────────────────┴─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┴─────────────────╯

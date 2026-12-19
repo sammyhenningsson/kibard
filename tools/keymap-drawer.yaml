@@ -90,6 +90,7 @@ parse_config:
     "&AK_D": {t: "D", s: "F→Ö G→Y"}
     "&AK_G": {t: "G", s: "Ö→R D→J"}
     "&AK_R": {t: "R", h: "LSHIFT", s: "L→F M→Ö A→G"}
+    "&AK_L": {t: "L", s: "R→R"}
     "&AK_Y": {t: "Y", h: "LALT", s: "J→A"}
     "&AK_Z": {t: "Z", s: "E→E J→O"}
     "&AK_I": {t: "I", s: "E→U"}
