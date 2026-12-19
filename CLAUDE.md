@@ -149,7 +149,7 @@ bindings.
 (urob's `zmk-adaptive-key` module): right after the trigger, a key types a
 different letter. Two are swaps `[X, Y, Z]`, where right after X keys Y and Z
 trade places (a pair of adaptive keys pointing at each other): `[U, E, O]`
-and `[S, D, C]`. The rest are one-way: `HD → HÅ`, `HK → HJ`, `KC → KE`, `KP → KO`, `PK → PO`, `PC → PR`, `FC → FL`, `HC → HL`, `FQ → FJ`, `OQ → OA`, `GW → GS`, `KW → KU`, `CW → CH`, `UW → UK`, `NR → NN`, `RH → RJ`, `Esc K → Esc .`, `Esc Ö → Esc -`, `Shift+I E → I␣` (only after a capital I), and C repeats L or M (`LC → LL`, `MC → MM`).
+and `[S, D, C]`. The rest are one-way: `HD → HÅ`, `HK → HJ`, `KC → KE`, `KP → KO`, `PK → PO`, `PC → PR`, `FC → FL`, `HC → HL`, `FQ → FJ`, `OQ → OA`, `GW → GS`, `KW → KU`, `CW → CH`, `UW → UK`, `BW → BJ`, `NR → NN`, `RH → RJ`, `Esc K → Esc .`, `Esc Ö → Esc -`, `Shift+I E → I␣` (only after a capital I), and C repeats L or M (`LC → LL`, `MC → MM`).
 They live on `AS_E`, `AS_R`, `AS_O`, `AS_D`, `AS_C`, `AS_Q`, `AS_P`, `AS_K`, `AS_W`, `AS_H` and `AS_OO` (which keep their holds: Vim on P and K, BT on W, Alt on H, Ctrl+Alt on Ö). A rule fires only while typing: the
 trigger must be pressed less than `AS_IDLE_MS` (400 ms) earlier, with no modifier
 other than Shift (`strict-modifiers` plus `LS`/`RS` triggers via `AS_TRIGGER`),
