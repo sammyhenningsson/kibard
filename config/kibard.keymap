@@ -197,7 +197,7 @@
         // keys Y and Z trade places, via a pair of adaptive keys pointing at
         // each other: [U, E, O] and [S, D, C]. The rest are one-way: HD -> HÅ,
         // HK -> HJ, KC -> KE, KP -> KO, PK -> PO, PC -> PR, FC -> FL, HC -> HL, FQ -> FJ,
-        // OQ -> OA, GW -> GS, KW -> KU, CW -> CH, UW -> UK, BW -> BJ, NR -> NN, RH -> RJ, and C repeats L or M: LC -> LL, MC -> MM.
+        // OQ -> OA, GW -> GS, KW -> KU, CW -> CH, UW -> UK, BW -> BJ, NR -> NN, and C repeats L or M: LC -> LL, MC -> MM.
         // After a capital I only, E types Space (`I am`); a lowercase i leaves E alone.
         // Esc K -> Esc . and Esc Ö -> Esc - are the rules with a non-letter trigger.
         // Output is a plain &kp: a rule only fires mid-word, where a hold is
@@ -225,14 +225,6 @@
             bindings = <&HML LSHIFT R>;
 
             as_nr { trigger-keys = <AS_TRIGGER(N)>; bindings = <&kp N>; AS_GUARD };
-        };
-
-        AS_H: AS_H {
-            compatible = "zmk,behavior-adaptive-key";
-            #binding-cells = <0>;
-            bindings = <&HMR LALT H>;
-
-            as_rh { trigger-keys = <AS_TRIGGER(R)>; bindings = <&kp J>; AS_GUARD };
         };
 
         AS_O: AS_O {
@@ -771,7 +763,7 @@
                 //╭─────────────────┬─────────────────┬─────────────────┬─────────────────┬─────────────────╮                      ╭─────────────────┬─────────────────┬─────────────────┬─────────────────┬─────────────────╮
                     &none             &AS_W             &AS_D             &kp G             &AS_Q                                    &kp BSPC          &lt L_FUNC F      &AS_O             &lt L_BT U        &none
                 //├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤
-                    &HML_LT L_MOUSE N &AS_R             &HML LCTRL T      &HML LALT S       &lt L_VIM B                              &lt L_VIM V       &AS_H             &HMR RCTRL A      &AS_E             &HMR RGUI I
+                    &HML_LT L_MOUSE N &AS_R             &HML LCTRL T      &HML LALT S       &lt L_VIM B                              &lt L_VIM V       &HMR LALT H       &HMR RCTRL A      &AS_E             &HMR RGUI I
                 //├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤
                     &HML_LT L_WKSP Y  &AS_P             &lt L_SYM M       &AS_C             &kp COMMA                                &kp DOT           &kp L             &lt L_SYM SE_ADIA &AS_K             &AS_OO
                 //╰─────────────────┴─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┴─────────────────╯
