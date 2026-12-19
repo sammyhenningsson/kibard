@@ -88,13 +88,12 @@ parse_config:
     "&AS_OO": {t: "Ö", h: "Ctrl+Alt", s: "⎋→-"}
     "&AK_P": {t: "P", h: "LALT", s: "V→Ä Å→K"}
     "&AK_X": {t: "X", h: "LCTRL", s: "P→P Å→E S→K"}
-    "&AK_J": {t: "J", h: "LSHIFT", s: "Å→R"}
-    "&AK_S": {t: "S", s: "N→R J→O"}
+    "&AK_S": {t: "S", s: "N→R J→O T→J"}
     "&AK_D": {t: "D", s: "F→Ö"}
-    "&AK_G": {t: "G", s: "Ö→R"}
+    "&AK_G": {t: "G", s: "Ö→R D→J"}
     "&AK_T": {t: "T", s: "J→U"}
-    "&AK_A": {t: "A", h: "LCTRL", s: "M→Ö L→F"}
-    "&AK_Y": {t: "Y", h: "LALT", s: "A→G"}
+    "&AK_R": {t: "R", h: "LSHIFT", s: "L→F M→Ö A→G"}
+    "&AK_Y": {t: "Y", h: "LALT", s: "J→A A→G"}
     "&AK_Z": {t: "Z", s: "E→E"}
     "&AK_I": {t: "I", s: "E→U"}
     "&AK_MINUS": {t: "-", s: ";→⏎"}
