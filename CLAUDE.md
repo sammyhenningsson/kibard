@@ -157,12 +157,12 @@ so shortcuts like Ctrl+F don't trigger it. Adapted output is a plain `&kp` with
 no home-row-mod or layer hold.
 
 `AK_*` are one-way adaptive keys on Alpha+ (layer 5): `JX → JU`, `JZ → JO`, `KX → KU`, `KZ → KO`, `PX → PP`, `ÅX → ÅE`,
-`ÅP → ÅK`, `FD → FÖ`, `ÖG → ÖR`, `VP → VÄ`, `TK → TV`, `ST → SV`, `KT → KV`, `DG → DJ`, `GD → GY`, `JY → JA`, `JR → JD`, `LR → LF`, `MR → MÖ`, `AR → AG`, `RL → RR`, `EZ → EE`, `EI → EU`. J, Å, X and Z live only on Alpha+, so these
+`ÅP → ÅK`, `FD → FÖ`, `ÖG → ÖR`, `VP → VÄ`, `TK → TV`, `ST → SV`, `KT → KV`, `LT → LV`, `DG → DJ`, `GD → GY`, `JY → JA`, `JR → JD`, `LR → LF`, `MR → MÖ`, `AR → AG`, `RL → RR`, `EZ → EE`, `EI → EU`. J, Å, X and Z live only on Alpha+, so these
 finish common bigrams without releasing the layer. `FD` and `ÖG` chain: base F,
 then D and G on Alpha+ (pos 22, 23), types `för`. J sits on the home row under
 the middle finger (pos 12), with K above it and D below it, so `DG → DJ` puts
-`dj` on the index finger. V sits under the pinky (pos 20), and `TK → TV`, `ST → SV` and `KT → KV` also
-type it after T, S and K. A is not on Alpha+: `JY → JA` types it after J. `AR → AG` then types G, so J Y R is `jag`, a
+`dj` on the index finger. V sits under the pinky (pos 20), and `TK → TV`, `ST → SV`, `KT → KV` and `LT → LV` also
+type it after T, S, K and L. A is not on Alpha+: `JY → JA` types it after J. `AR → AG` then types G, so J Y R is `jag`, a
 roll from middle to index to ring finger. Like the `AS_*` keys, they fire only
 within `AS_IDLE_MS` of the trigger, but without `strict-modifiers`.
 

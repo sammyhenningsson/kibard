@@ -310,7 +310,7 @@
         // on the same layer types the letter that usually follows, so the
         // thumb never has to let go of Alpha+. JX -> JU, JZ -> JO, KX -> KU, KZ -> KO, PX -> PP,
         // ÅX -> ÅE, ÅP -> ÅK, FD -> FÖ, ÖG -> ÖR, VP -> VÄ,
-        // TK -> TV, ST -> SV, KT -> KV, DG -> DJ, GD -> GY, JY -> JA, JR -> JD, LR -> LF, MR -> MÖ, AR -> AG, RL -> RR, EZ -> EE,
+        // TK -> TV, ST -> SV, KT -> KV, LT -> LV, DG -> DJ, GD -> GY, JY -> JA, JR -> JD, LR -> LF, MR -> MÖ, AR -> AG, RL -> RR, EZ -> EE,
         // EI -> EU. FD and ÖG chain: F, then D and G on Alpha+, types FÖR; J Y R types JAG. D and J share the
         // middle finger, hence DG -> DJ. Like the Graphmod ones, they only
         // fire within AS_IDLE_MS of the trigger; modifiers aren't checked.
@@ -349,6 +349,7 @@
 
             ak_st { trigger-keys = <S>; bindings = <&kp V>; max-prior-idle-ms = <AS_IDLE_MS>; };
             ak_kt { trigger-keys = <K>; bindings = <&kp V>; max-prior-idle-ms = <AS_IDLE_MS>; };
+            ak_lt { trigger-keys = <L>; bindings = <&kp V>; max-prior-idle-ms = <AS_IDLE_MS>; };
         };
 
         AK_D: AK_D {
