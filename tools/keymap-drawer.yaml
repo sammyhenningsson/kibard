@@ -42,8 +42,6 @@ parse_config:
     "&kp SE_ADIA": "Ä"
     "&kp SE_AA": "Å"
     "&kp SE_OO": "Ö"
-    # SE_AA preprocesses to LEFT_BRACKET, so the home-row mod needs its own label.
-    "&HMR RSHIFT SE_AA": {t: "Å", h: "RSHIFT"}
     # MEH is LC(LS(LALT)): Ctrl+Shift on the Alt keycode, which keymap-drawer
     # draws as "Ctl+Sft+LALT" instead of recognizing it as Meh.
     "&HMR MEH F14": {t: F14, h: MEH}
@@ -93,6 +91,7 @@ parse_config:
     "&AK_R": {t: "R", h: "LSHIFT", s: "L→F M→Ö A→G J→D"}
     "&AK_L": {t: "L", s: "R→R"}
     "&AK_Y": {t: "Y", h: "LALT", s: "J→A"}
+    "&AK_AA": {t: "Å", h: "RSHIFT", s: "J→Ö"}
     "&AK_Z": {t: "Z", s: "E→E J→O K→O"}
     "&AK_I": {t: "I", s: "E→U"}
     "&AK_MINUS": {t: "-", s: ";→⏎"}

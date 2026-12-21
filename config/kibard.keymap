@@ -310,7 +310,7 @@
         // on the same layer types the letter that usually follows, so the
         // thumb never has to let go of Alpha+. JX -> JU, JZ -> JO, KX -> KU, KZ -> KO, PX -> PP,
         // ÅX -> ÅE, ÅP -> ÅK, FD -> FÖ, ÖG -> ÖR, VP -> VÄ,
-        // TK -> TV, ST -> SV, KT -> KV, LT -> LV, DG -> DJ, GD -> GY, JY -> JA, JR -> JD, LR -> LF, MR -> MÖ, AR -> AG, RL -> RR, EZ -> EE,
+        // TK -> TV, ST -> SV, KT -> KV, LT -> LV, DG -> DJ, GD -> GY, JY -> JA, JR -> JD, JÅ -> JÖ, LR -> LF, MR -> MÖ, AR -> AG, RL -> RR, EZ -> EE,
         // EI -> EU. FD and ÖG chain: F, then D and G on Alpha+, types FÖR; J Y R types JAG. D and J share the
         // middle finger, hence DG -> DJ. Like the Graphmod ones, they only
         // fire within AS_IDLE_MS of the trigger; modifiers aren't checked.
@@ -395,6 +395,14 @@
             bindings = <&HML LALT Y>;
 
             ak_jy { trigger-keys = <J>; bindings = <&kp A>; max-prior-idle-ms = <AS_IDLE_MS>; };
+        };
+
+        AK_AA: AK_AA {
+            compatible = "zmk,behavior-adaptive-key";
+            #binding-cells = <0>;
+            bindings = <&HMR RSHIFT SE_AA>;
+
+            ak_jaa { trigger-keys = <J>; bindings = <&kp SE_OO>; max-prior-idle-ms = <AS_IDLE_MS>; };
         };
 
         // EZ -> EE: double E without leaving Alpha+.
@@ -858,7 +866,7 @@
                 //╭─────────────────┬─────────────────┬─────────────────┬─────────────────┬─────────────────╮                      ╭─────────────────┬─────────────────┬─────────────────┬─────────────────┬─────────────────╮
                     &none             &AK_T             &AK_K             &kp S             &kp CAPS                                 &kp BSPC          &AK_I             &AK_Z             &kp E             &none
                 //├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤
-                    &HML LGUI N       &AK_R             &HML LCTRL J      &AK_Y             &AK_L                                    &kp DEL           &AK_P             &AK_X             &HMR RSHIFT SE_AA &kp RET
+                    &HML LGUI N       &AK_R             &HML LCTRL J      &AK_Y             &AK_L                                    &kp DEL           &AK_P             &AK_X             &AK_AA            &kp RET
                 //├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤
                     &kp V             &kp F             &AK_D             &AK_G             &kp PRINTSCREEN                          &none             &kp SE_SEMI       &AK_MINUS         &kp SE_UNDER      &kp SE_COLON
                 //╰─────────────────┴─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┴─────────────────╯

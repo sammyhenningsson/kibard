@@ -140,7 +140,7 @@ on Symbols (pos 19) → Symbols+.
 
 Alpha+ has the same home row mods as Graphmod: Shift on R (pos 11, inside
 `AK_R`, as on Graphmod), Ctrl on J, Alt on Y, Alt on P (pos 16, inside `AK_P`), Ctrl on X and
-Shift on Å. `tools/sync-oryx.py` expands one-argument `#define`s before reading
+Shift on Å (inside `AK_AA`). `tools/sync-oryx.py` expands one-argument `#define`s before reading
 bindings.
 
 ### Adaptive keys
@@ -157,9 +157,9 @@ so shortcuts like Ctrl+F don't trigger it. Adapted output is a plain `&kp` with
 no home-row-mod or layer hold.
 
 `AK_*` are one-way adaptive keys on Alpha+ (layer 5): `JX → JU`, `JZ → JO`, `KX → KU`, `KZ → KO`, `PX → PP`, `ÅX → ÅE`,
-`ÅP → ÅK`, `FD → FÖ`, `ÖG → ÖR`, `VP → VÄ`, `TK → TV`, `ST → SV`, `KT → KV`, `LT → LV`, `DG → DJ`, `GD → GY`, `JY → JA`, `JR → JD`, `LR → LF`, `MR → MÖ`, `AR → AG`, `RL → RR`, `EZ → EE`, `EI → EU`. J, Å, X and Z live only on Alpha+, so these
+`ÅP → ÅK`, `FD → FÖ`, `ÖG → ÖR`, `VP → VÄ`, `TK → TV`, `ST → SV`, `KT → KV`, `LT → LV`, `DG → DJ`, `GD → GY`, `JY → JA`, `JR → JD`, `JÅ → JÖ`, `LR → LF`, `MR → MÖ`, `AR → AG`, `RL → RR`, `EZ → EE`, `EI → EU`. J, Å, X and Z live only on Alpha+, so these
 finish common bigrams without releasing the layer. `FD` and `ÖG` chain: base F,
-then D and G on Alpha+ (pos 22, 23), types `för`. J sits on the home row under
+then D and G on Alpha+ (pos 22, 23), types `för`. `JÅ` chains into `ÖG` too: J Å G types `jör`. J sits on the home row under
 the middle finger (pos 12), with K above it and D below it, so `DG → DJ` puts
 `dj` on the index finger. V sits under the pinky (pos 20), and `TK → TV`, `ST → SV`, `KT → KV` and `LT → LV` also
 type it after T, S, K and L. A is not on Alpha+: `JY → JA` types it after J. `AR → AG` then types G, so J Y R is `jag`, a
@@ -184,7 +184,7 @@ and a label in `tools/keymap-drawer.yaml`.
 
 ### Swedish key defines
 
-All `SE_*` macros at the top of `kibard.keymap` map Swedish characters and symbols to their positions on a Swedish keyboard layout (e.g. `SE_AA`, `SE_ADIA`, `SE_OO` for å, ä, ö). On the base layer ä and ö sit directly on keys (`SE_ADIA` at pos 27, `SE_OO` at pos 29 via `AS_OO`); pos 9 is `&none`. Å lives on Alpha+ (`SE_AA` at pos 18, with Shift on hold), and on the base layer D types it right after H (`HD → HÅ`).
+All `SE_*` macros at the top of `kibard.keymap` map Swedish characters and symbols to their positions on a Swedish keyboard layout (e.g. `SE_AA`, `SE_ADIA`, `SE_OO` for å, ä, ö). On the base layer ä and ö sit directly on keys (`SE_ADIA` at pos 27, `SE_OO` at pos 29 via `AS_OO`); pos 9 is `&none`. Å lives on Alpha+ (`AK_AA` at pos 18, with Shift on hold), and on the base layer D types it right after H (`HD → HÅ`).
 
 `&caps_word` has its `continue-list` overridden with `SE_UNDER`/`SE_MINUS`, since
 the default `UNDERSCORE` is US `_` (Swedish `?`). Caps word shifts only A–Z

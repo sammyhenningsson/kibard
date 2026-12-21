@@ -290,7 +290,7 @@ EQUIVALENT = {
     # One-way adaptive keys on Alpha+: compare as the default binding.
     "AK_X": "mt LCTRL X", "AK_P": "mt LALT P", "AK_K": "kp K", "AK_T": "kp T",
     "AK_D": "kp D", "AK_G": "kp G", "AK_R": "mt LSHIFT R", "AK_L": "kp L", "AK_Y": "mt LALT Y",
-    "AK_Z": "kp Z", "AK_I": "kp I",
+    "AK_Z": "kp Z", "AK_I": "kp I", "AK_AA": "mt LSHIFT SE_AA",
     # Contraction adaptive keys on Symbols.
     "AK_LPAR": "mt LALT SE_LPAR", "AK_RPAR": "mt LCTRL SE_RPAR",
     "AK_EQUAL": "kp SE_EQUAL", "AK_LBRACE": "kp SE_LBRACE",
