@@ -306,13 +306,13 @@
         };
 
 
-        // One-way adaptive keys on Alpha+: right after J, K, P, Å, F, Ö, V, T, S, D, G, L, M, A, R, E, N or B, a key
+        // One-way adaptive keys on Alpha+: right after J, K, P, Å, F, Ö, V, T, S, D, G, L, M, R, E or N, a key
         // on the same layer types the letter that usually follows, so the
         // thumb never has to let go of Alpha+. JX -> JU, JZ -> JO, KX -> KU, KZ -> KO, PX -> PP,
-        // ÅX -> ÅE, ÅP -> ÅK, FD -> FÖ, ÖG -> ÖR, VP -> VÄ,
-        // TK -> TV, ST -> SV, KT -> KV, LT -> LV, DG -> DJ, GD -> GY, DF -> DY, NA -> NY, BA -> BY, JR -> JD, JÅ -> JÖ, LR -> LF, MR -> MÖ, AR -> AG, RL -> RR, EZ -> EE,
-        // EI -> EU. FD and ÖG chain: F, then D and G on Alpha+, types FÖR; J A R types JAG. D and J share the
-        // middle finger, hence DG -> DJ. Like the Graphmod ones, they only
+        // ÅX -> ÅE, ÅP -> ÅK, FD -> FÖ, ÖL -> ÖR, VP -> VÄ,
+        // TK -> TV, ST -> SV, KT -> KV, DL -> DJ, FL -> FJ, TG -> TJ, GD -> GY, DF -> DY, NG -> NY, GR -> GY, JR -> JA, JÅ -> JÖ, LR -> LF, MR -> MÖ, RG -> RR, EZ -> EE,
+        // EI -> EU. FD and ÖL chain: F, then D and L on Alpha+, types FÖR. A and Y have no key on Alpha+:
+        // JR -> JA, and GD, DF, NG and GR type Y. Like the Graphmod ones, they only
         // fire within AS_IDLE_MS of the trigger; modifiers aren't checked.
         AK_X: AK_X {
             compatible = "zmk,behavior-adaptive-key";
@@ -349,7 +349,6 @@
 
             ak_st { trigger-keys = <S>; bindings = <&kp V>; max-prior-idle-ms = <AS_IDLE_MS>; };
             ak_kt { trigger-keys = <K>; bindings = <&kp V>; max-prior-idle-ms = <AS_IDLE_MS>; };
-            ak_lt { trigger-keys = <L>; bindings = <&kp V>; max-prior-idle-ms = <AS_IDLE_MS>; };
         };
 
         AK_D: AK_D {
@@ -372,21 +371,22 @@
         AK_G: AK_G {
             compatible = "zmk,behavior-adaptive-key";
             #binding-cells = <0>;
-            bindings = <&kp G>;
+            bindings = <&HML LALT G>;
 
-            ak_oog { trigger-keys = <SE_OO>; bindings = <&kp R>; max-prior-idle-ms = <AS_IDLE_MS>; };
-            ak_dg { trigger-keys = <D>; bindings = <&kp J>; max-prior-idle-ms = <AS_IDLE_MS>; };
+            ak_ng { trigger-keys = <N>; bindings = <&kp Y>; max-prior-idle-ms = <AS_IDLE_MS>; };
+            ak_tg { trigger-keys = <T>; bindings = <&kp J>; max-prior-idle-ms = <AS_IDLE_MS>; };
+            ak_rg { trigger-keys = <R>; bindings = <&kp R>; max-prior-idle-ms = <AS_IDLE_MS>; };
         };
 
         AK_R: AK_R {
             compatible = "zmk,behavior-adaptive-key";
             #binding-cells = <0>;
-            bindings = <&HML LSHIFT R>;
+            bindings = <&HML LCTRL R>;
 
             ak_lr { trigger-keys = <L>; bindings = <&kp F>; max-prior-idle-ms = <AS_IDLE_MS>; };
             ak_mr { trigger-keys = <M>; bindings = <&kp SE_OO>; max-prior-idle-ms = <AS_IDLE_MS>; };
-            ak_ar { trigger-keys = <A>; bindings = <&kp G>; max-prior-idle-ms = <AS_IDLE_MS>; };
-            ak_jr { trigger-keys = <J>; bindings = <&kp D>; max-prior-idle-ms = <AS_IDLE_MS>; };
+            ak_jr { trigger-keys = <J>; bindings = <&kp A>; max-prior-idle-ms = <AS_IDLE_MS>; };
+            ak_gr { trigger-keys = <G>; bindings = <&kp Y>; max-prior-idle-ms = <AS_IDLE_MS>; };
         };
 
         AK_L: AK_L {
@@ -394,16 +394,9 @@
             #binding-cells = <0>;
             bindings = <&kp L>;
 
-            ak_rl { trigger-keys = <R>; bindings = <&kp R>; max-prior-idle-ms = <AS_IDLE_MS>; };
-        };
-
-        AK_A: AK_A {
-            compatible = "zmk,behavior-adaptive-key";
-            #binding-cells = <0>;
-            bindings = <&HML LALT A>;
-
-            ak_na { trigger-keys = <N>; bindings = <&kp Y>; max-prior-idle-ms = <AS_IDLE_MS>; };
-            ak_ba { trigger-keys = <B>; bindings = <&kp Y>; max-prior-idle-ms = <AS_IDLE_MS>; };
+            ak_ool { trigger-keys = <SE_OO>; bindings = <&kp R>; max-prior-idle-ms = <AS_IDLE_MS>; };
+            ak_dl { trigger-keys = <D>; bindings = <&kp J>; max-prior-idle-ms = <AS_IDLE_MS>; };
+            ak_fl { trigger-keys = <F>; bindings = <&kp J>; max-prior-idle-ms = <AS_IDLE_MS>; };
         };
 
         AK_AA: AK_AA {
@@ -875,9 +868,9 @@
                 //╭─────────────────┬─────────────────┬─────────────────┬─────────────────┬─────────────────╮                      ╭─────────────────┬─────────────────┬─────────────────┬─────────────────┬─────────────────╮
                     &none             &AK_T             &AK_K             &kp S             &kp CAPS                                 &kp BSPC          &AK_I             &AK_Z             &kp E             &none
                 //├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤
-                    &HML LGUI N       &AK_R             &HML LCTRL J      &AK_A             &AK_L                                    &kp DEL           &AK_P             &AK_X             &AK_AA            &kp RET
+                    &HML LGUI N       &HML LSHIFT J     &AK_R             &AK_G             &kp B                                    &kp DEL           &AK_P             &AK_X             &AK_AA            &kp RET
                 //├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤
-                    &kp V             &AK_F             &AK_D             &AK_G             &kp PRINTSCREEN                          &none             &kp SE_SEMI       &AK_MINUS         &kp SE_UNDER      &kp SE_COLON
+                    &kp V             &AK_F             &AK_D             &AK_L             &kp PRINTSCREEN                          &none             &kp SE_SEMI       &AK_MINUS         &kp SE_UNDER      &kp SE_COLON
                 //╰─────────────────┴─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┴─────────────────╯
                                                                           &trans            &caps_word                               &trans            &trans
                 //                                                      ╰─────────────────┴─────────────────╯                      ╰─────────────────┴─────────────────╯
