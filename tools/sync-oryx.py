@@ -288,13 +288,14 @@ EQUIVALENT = {
     "AS_Q": "kp Q", "AS_P": "lt 7 P", "AS_K": "lt 7 K", "AS_W": "lt 9 W",
     "AS_OO": "mt LC LALT SE_OO",
     # One-way adaptive keys on Alpha+: compare as the default binding.
-    "AK_X": "mt LCTRL X", "AK_P": "mt LALT P", "AK_K": "kp K", "AK_T": "kp T",
+    "AK_X": "mt LCTRL X", "AK_E": "kp E", "AK_P": "mt LALT P", "AK_K": "kp K", "AK_T": "kp T",
     "AK_D": "kp D", "AK_F": "kp F", "AK_G": "mt LALT G", "AK_R": "mt LCTRL R", "AK_L": "kp L",
     "AK_Z": "kp Z", "AK_I": "kp I", "AK_AA": "mt LSHIFT SE_AA",
     # Contraction adaptive keys on Symbols.
     "AK_LPAR": "mt LALT SE_LPAR", "AK_RPAR": "mt LCTRL SE_RPAR",
     "AK_EQUAL": "kp SE_EQUAL", "AK_LBRACE": "kp SE_LBRACE",
     "AK_RBRACE": "kp SE_RBRACE", "AK_MINUS": "kp SE_MINUS",
+    "AK_COLON": "kp SE_COLON",
     "AK_N": "kp N",
 }
 
