@@ -149,7 +149,7 @@ bindings.
 (urob's `zmk-adaptive-key` module): right after the trigger, a key types a
 different letter. Two are swaps `[X, Y, Z]`, where right after X keys Y and Z
 trade places (a pair of adaptive keys pointing at each other): `[U, E, O]`
-and `[S, D, C]`. The rest are one-way: `HD → HÅ`, `HK → HJ`, `KC → KE`, `KP → KO`, `PK → PO`, `PC → PR`, `FC → FL`, `HC → HL`, `FQ → FJ`, `OQ → OA`, `GW → GS`, `KW → KU`, `CW → CH`, `UW → UK`, `BW → BJ`, `NR → NN`, `Esc K → Esc .`, `Esc Ö → Esc -`, `Shift+I E → I␣` (only after a capital I), and C repeats L or M (`LC → LL`, `MC → MM`).
+and `[S, D, C]`. The rest are one-way: `HD → HÅ`, `HK → HJ`, `KC → KE`, `KP → KO`, `PK → PO`, `PC → PR`, `FC → FL`, `HC → HL`, `FQ → FJ`, `OQ → OA`, `GW → GS`, `KW → KU`, `CW → CH`, `UW → UK`, `NR → NN`, `Esc K → Esc .`, `Esc Ö → Esc -`, `Shift+I E → I␣` (only after a capital I), and C repeats L or M (`LC → LL`, `MC → MM`).
 They live on `AS_E`, `AS_R`, `AS_O`, `AS_D`, `AS_C`, `AS_Q`, `AS_P`, `AS_K`, `AS_W` and `AS_OO` (which keep their holds: Vim on P and K, BT on W, Ctrl+Alt on Ö). A rule fires only while typing: the
 trigger must be pressed less than `AS_IDLE_MS` (400 ms) earlier, with no modifier
 other than Shift (`strict-modifiers` plus `LS`/`RS` triggers via `AS_TRIGGER`),
@@ -157,13 +157,13 @@ so shortcuts like Ctrl+F don't trigger it. Adapted output is a plain `&kp` with
 no home-row-mod or layer hold.
 
 `AK_*` are one-way adaptive keys on Alpha+ (layer 5): `JX → JU`, `JZ → JO`, `KX → KU`, `KZ → KO`, `PX → PP`, `ÅX → ÅE`,
-`ÅP → ÅK`, `FD → FÖ`, `ÖL → ÖR`, `VP → VÄ`, `TK → TV`, `ST → SV`, `KT → KV`, `DL → DJ`, `FL → FJ`, `TG → TJ`, `GD → GY`, `DF → DY`, `NG → NY`, `GR → GY`, `JR → JA`, `JÅ → JÖ`, `LR → LF`, `MR → MÖ`, `RG → RR`, `EZ → EE`, `EI → EU`. J, Å, X and Z live only on Alpha+, so these
+`ÅP → ÅK`, `FD → FÖ`, `ÖL → ÖR`, `VP → VÄ`, `TK → TV`, `ST → SV`, `KT → KV`, `DL → DJ`, `FL → FJ`, `TG → TJ`, `GD → GY`, `DF → DY`, `NG → NY`, `GR → GY`, `JR → JA`, `JÅ → JÖ`, `LR → LF`, `MR → MÖ`, `RG → RR`, `MG → MA`, `EZ → EE`, `EI → EU`. J, Å, X and Z live only on Alpha+, so these
 finish common bigrams without releasing the layer. The left half of Alpha+ is
 `T K S Caps` on top (pos 0 is `&none`), `N J R G B` on the home row and
 `V F D L PrtSc` below. `FD` and `ÖL` chain: base F, then D and L on Alpha+
 (pos 22, 23), types `för`. `JÅ` chains into `ÖL` too: J Å L types `jör`.
 `DL → DJ`, `FL → FJ` and `TG → TJ` type J after D, F and T. V sits under the pinky (pos 20), and `TK → TV`, `ST → SV` and `KT → KV` also
-type it after T, S and K. A and Y are not on Alpha+: `JR → JA` types A after J, and
+type it after T, S and K. A and Y are not on Alpha+: `JR → JA` and `MG → MA` type A after J and M, and
 `GD → GY`, `DF → DY`, `NG → NY` and `GR → GY` type Y. Like the `AS_*` keys, they fire only
 within `AS_IDLE_MS` of the trigger, but without `strict-modifiers`.
 

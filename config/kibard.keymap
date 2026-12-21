@@ -197,7 +197,7 @@
         // keys Y and Z trade places, via a pair of adaptive keys pointing at
         // each other: [U, E, O] and [S, D, C]. The rest are one-way: HD -> HÅ,
         // HK -> HJ, KC -> KE, KP -> KO, PK -> PO, PC -> PR, FC -> FL, HC -> HL, FQ -> FJ,
-        // OQ -> OA, GW -> GS, KW -> KU, CW -> CH, UW -> UK, BW -> BJ, NR -> NN, and C repeats L or M: LC -> LL, MC -> MM.
+        // OQ -> OA, GW -> GS, KW -> KU, CW -> CH, UW -> UK, NR -> NN, and C repeats L or M: LC -> LL, MC -> MM.
         // After a capital I only, E types Space (`I am`); a lowercase i leaves E alone.
         // Esc K -> Esc . and Esc Ö -> Esc - are the rules with a non-letter trigger.
         // Output is a plain &kp: a rule only fires mid-word, where a hold is
@@ -294,7 +294,6 @@
             as_kw { trigger-keys = <AS_TRIGGER(K)>; bindings = <&kp U>; AS_GUARD };
             as_cw { trigger-keys = <AS_TRIGGER(C)>; bindings = <&kp H>; AS_GUARD };
             as_uw { trigger-keys = <AS_TRIGGER(U)>; bindings = <&kp K>; AS_GUARD };
-            as_bw { trigger-keys = <AS_TRIGGER(B)>; bindings = <&kp J>; AS_GUARD };
         };
 
         AS_OO: AS_OO {
@@ -310,9 +309,9 @@
         // on the same layer types the letter that usually follows, so the
         // thumb never has to let go of Alpha+. JX -> JU, JZ -> JO, KX -> KU, KZ -> KO, PX -> PP,
         // ÅX -> ÅE, ÅP -> ÅK, FD -> FÖ, ÖL -> ÖR, VP -> VÄ,
-        // TK -> TV, ST -> SV, KT -> KV, DL -> DJ, FL -> FJ, TG -> TJ, GD -> GY, DF -> DY, NG -> NY, GR -> GY, JR -> JA, JÅ -> JÖ, LR -> LF, MR -> MÖ, RG -> RR, EZ -> EE,
+        // TK -> TV, ST -> SV, KT -> KV, DL -> DJ, FL -> FJ, TG -> TJ, GD -> GY, DF -> DY, NG -> NY, GR -> GY, JR -> JA, JÅ -> JÖ, LR -> LF, MR -> MÖ, RG -> RR, MG -> MA, EZ -> EE,
         // EI -> EU. FD and ÖL chain: F, then D and L on Alpha+, types FÖR. A and Y have no key on Alpha+:
-        // JR -> JA, and GD, DF, NG and GR type Y. Like the Graphmod ones, they only
+        // JR -> JA and MG -> MA type A; GD, DF, NG and GR type Y. Like the Graphmod ones, they only
         // fire within AS_IDLE_MS of the trigger; modifiers aren't checked.
         AK_X: AK_X {
             compatible = "zmk,behavior-adaptive-key";
@@ -376,6 +375,7 @@
             ak_ng { trigger-keys = <N>; bindings = <&kp Y>; max-prior-idle-ms = <AS_IDLE_MS>; };
             ak_tg { trigger-keys = <T>; bindings = <&kp J>; max-prior-idle-ms = <AS_IDLE_MS>; };
             ak_rg { trigger-keys = <R>; bindings = <&kp R>; max-prior-idle-ms = <AS_IDLE_MS>; };
+            ak_mg { trigger-keys = <M>; bindings = <&kp A>; max-prior-idle-ms = <AS_IDLE_MS>; };
         };
 
         AK_R: AK_R {
