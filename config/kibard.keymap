@@ -305,13 +305,13 @@
         };
 
 
-        // One-way adaptive keys on Alpha+: right after J, K, P, Å, F, Ö, V, T, S, D, G, L, M, R, E or N, a key
+        // One-way adaptive keys on Alpha+: right after J, K, P, Å, F, Ö, V, T, S, D, G, M, R, E, N or B, a key
         // on the same layer types the letter that usually follows, so the
         // thumb never has to let go of Alpha+. JX -> JU, JZ -> JO, KX -> KU, KZ -> KO, PX -> PP,
         // ÅX -> ÅE, ÅP -> ÅK, FD -> FÖ, ÖL -> ÖR, VP -> VÄ,
-        // TK -> TV, ST -> SV, KT -> KV, DL -> DJ, FL -> FJ, TG -> TJ, GD -> GY, DF -> DY, NG -> NY, GR -> GY, JR -> JA, JÅ -> JÖ, LR -> LF, MR -> MÖ, RG -> RR, MG -> MA, EZ -> EE,
+        // TK -> TV, ST -> SV, KT -> KV, DL -> DJ, FL -> FJ, TG -> TJ, DF -> DY, NG -> NY, BG -> BY, GR -> GY, JR -> JA, JÅ -> JÖ, MR -> MÖ, RG -> RR, MG -> MA, EZ -> EE,
         // EI -> EU. FD and ÖL chain: F, then D and L on Alpha+, types FÖR. A and Y have no key on Alpha+:
-        // JR -> JA and MG -> MA type A; GD, DF, NG and GR type Y. Like the Graphmod ones, they only
+        // JR -> JA and MG -> MA type A; DF, NG, BG and GR type Y. Like the Graphmod ones, they only
         // fire within AS_IDLE_MS of the trigger; modifiers aren't checked.
         AK_X: AK_X {
             compatible = "zmk,behavior-adaptive-key";
@@ -356,7 +356,6 @@
             bindings = <&kp D>;
 
             ak_fd { trigger-keys = <F>; bindings = <&kp SE_OO>; max-prior-idle-ms = <AS_IDLE_MS>; };
-            ak_gd { trigger-keys = <G>; bindings = <&kp Y>; max-prior-idle-ms = <AS_IDLE_MS>; };
         };
 
         AK_F: AK_F {
@@ -373,6 +372,7 @@
             bindings = <&HML LALT G>;
 
             ak_ng { trigger-keys = <N>; bindings = <&kp Y>; max-prior-idle-ms = <AS_IDLE_MS>; };
+            ak_bg { trigger-keys = <B>; bindings = <&kp Y>; max-prior-idle-ms = <AS_IDLE_MS>; };
             ak_tg { trigger-keys = <T>; bindings = <&kp J>; max-prior-idle-ms = <AS_IDLE_MS>; };
             ak_rg { trigger-keys = <R>; bindings = <&kp R>; max-prior-idle-ms = <AS_IDLE_MS>; };
             ak_mg { trigger-keys = <M>; bindings = <&kp A>; max-prior-idle-ms = <AS_IDLE_MS>; };
@@ -383,7 +383,6 @@
             #binding-cells = <0>;
             bindings = <&HML LCTRL R>;
 
-            ak_lr { trigger-keys = <L>; bindings = <&kp F>; max-prior-idle-ms = <AS_IDLE_MS>; };
             ak_mr { trigger-keys = <M>; bindings = <&kp SE_OO>; max-prior-idle-ms = <AS_IDLE_MS>; };
             ak_jr { trigger-keys = <J>; bindings = <&kp A>; max-prior-idle-ms = <AS_IDLE_MS>; };
             ak_gr { trigger-keys = <G>; bindings = <&kp Y>; max-prior-idle-ms = <AS_IDLE_MS>; };
