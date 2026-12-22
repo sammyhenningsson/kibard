@@ -309,8 +309,8 @@
         // on the same layer types the letter that usually follows, so the
         // thumb never has to let go of Alpha+. J- -> JÄ, JZ -> JO, JE -> JU, KE -> KU, KZ -> KO, PX -> PP,
         // ÅX -> ÅE, ÅP -> ÅK, FD -> FÖ, ÖL -> ÖR, VP -> VÄ,
-        // TK -> TV, ST -> SV, KT -> KV, DL -> DJ, FL -> FJ, TG -> TJ, DF -> DY, NG -> NY, BG -> BY, GR -> GY, JR -> JA, JÅ -> JE, J: -> JÖ, MR -> MÖ, RG -> RR, MG -> MA, EZ -> EE,
-        // EI -> EU. FD and ÖL chain: F, then D and L on Alpha+, types FÖR, and J : L types JÖR. A and Y have no key on Alpha+:
+        // TK -> TV, ST -> SV, KT -> KV, DL -> DJ, FL -> FJ, TG -> TJ, DF -> DY, NG -> NY, BG -> BY, GR -> GY, JR -> JA, JÅ -> JE, MR -> MÖ, RG -> RR, MG -> MA, EZ -> EE,
+        // EI -> EU. FD and ÖL chain: F, then D and L on Alpha+, types FÖR, and J Ö L types JÖR. A and Y have no key on Alpha+:
         // JR -> JA and MG -> MA type A; DF, NG, BG and GR type Y. Like the Graphmod ones, they only
         // fire within AS_IDLE_MS of the trigger; modifiers aren't checked.
         AK_X: AK_X {
@@ -411,14 +411,6 @@
             bindings = <&HMR RSHIFT SE_AA>;
 
             ak_jaa { trigger-keys = <J>; bindings = <&kp E>; max-prior-idle-ms = <AS_IDLE_MS>; };
-        };
-
-        AK_COLON: AK_COLON {
-            compatible = "zmk,behavior-adaptive-key";
-            #binding-cells = <0>;
-            bindings = <&kp SE_COLON>;
-
-            ak_jcolon { trigger-keys = <J>; bindings = <&kp SE_OO>; max-prior-idle-ms = <AS_IDLE_MS>; };
         };
 
         // EZ -> EE: double E without leaving Alpha+.
@@ -885,7 +877,7 @@
                 //├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤
                     &HML LGUI N       &HML LSHIFT J     &AK_R             &AK_G             &kp B                                    &kp DEL           &AK_P             &AK_X             &AK_AA            &kp RET
                 //├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┼─────────────────┤
-                    &kp V             &AK_F             &AK_D             &AK_L             &kp PRINTSCREEN                          &none             &kp SE_SEMI       &AK_MINUS         &kp SE_UNDER      &AK_COLON
+                    &kp V             &AK_F             &AK_D             &AK_L             &kp PRINTSCREEN                          &kp SE_COLON      &kp SE_SEMI       &AK_MINUS         &kp SE_UNDER      &kp SE_OO
                 //╰─────────────────┴─────────────────┼─────────────────┼─────────────────┼─────────────────┤                      ├─────────────────┼─────────────────┼─────────────────┼─────────────────┴─────────────────╯
                                                                           &trans            &caps_word                               &trans            &trans
                 //                                                      ╰─────────────────┴─────────────────╯                      ╰─────────────────┴─────────────────╯
