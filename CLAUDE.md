@@ -156,7 +156,7 @@ other than Shift (`strict-modifiers` plus `LS`/`RS` triggers via `AS_TRIGGER`),
 so shortcuts like Ctrl+F don't trigger it. Adapted output is a plain `&kp` with
 no home-row-mod or layer hold.
 
-`AK_*` are one-way adaptive keys on Alpha+ (layer 5): `JX → JÄ`, `JZ → JO`, `JE → JU`, `KE → KU`, `KZ → KO`, `PX → PP`, `ÅX → ÅE`,
+`AK_*` are one-way adaptive keys on Alpha+ (layer 5): `J- → JÄ`, `JZ → JO`, `JE → JU`, `KE → KU`, `KZ → KO`, `PX → PP`, `ÅX → ÅE`,
 `ÅP → ÅK`, `FD → FÖ`, `ÖL → ÖR`, `VP → VÄ`, `TK → TV`, `ST → SV`, `KT → KV`, `DL → DJ`, `FL → FJ`, `TG → TJ`, `DF → DY`, `NG → NY`, `BG → BY`, `GR → GY`, `JR → JA`, `JÅ → JE`, `J: → JÖ`, `MR → MÖ`, `RG → RR`, `MG → MA`, `EZ → EE`, `EI → EU`. J, Å, X and Z live only on Alpha+, so these
 finish common bigrams without releasing the layer. The left half of Alpha+ is
 `T K S Caps` on top (pos 0 is `&none`), `N J R G B` on the home row and
@@ -178,7 +178,7 @@ is `SPACE`: Space then Symbols+ N within `AS_IDLE_MS` also types `/`.
 
 `AK_MINUS` on Alpha+ (pos 27) sends Enter right after `;`, to end a line
 without leaving the layer. Its trigger is `SE_SEMI` (Shift+comma), so a plain comma
-doesn't trigger it.
+doesn't trigger it. Right after J it types Ä (`J- → JÄ`).
 
 A new `AS_*` or `AK_*` key needs an `EQUIVALENT` entry in `tools/sync-oryx.py`
 and a label in `tools/keymap-drawer.yaml`.
