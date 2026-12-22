@@ -138,7 +138,7 @@ overrides near the top of `kibard.keymap`; the two numbers are
 layers work right after it. `HMR_LT` is its right-hand mirror, used for `+`
 on Symbols (pos 19) → Symbols+.
 
-Alpha+ has the same home row mods as Graphmod: Shift on J (pos 11), Ctrl on R
+Alpha+ has the same home row mods as Graphmod: Shift on J (pos 11, inside `AK_J`), Ctrl on R
 (pos 12, inside `AK_R`), Alt on G (pos 13, inside `AK_G`), Alt on P (pos 16, inside `AK_P`), Ctrl on X and
 Shift on Å (inside `AK_AA`). `tools/sync-oryx.py` expands one-argument `#define`s before reading
 bindings.
@@ -157,7 +157,7 @@ so shortcuts like Ctrl+F don't trigger it. Adapted output is a plain `&kp` with
 no home-row-mod or layer hold.
 
 `AK_*` are one-way adaptive keys on Alpha+ (layer 5): `J- → JÄ`, `JZ → JO`, `JE → JU`, `KE → KU`, `KZ → KO`, `PX → PP`, `ÅX → ÅE`,
-`ÅP → ÅK`, `FD → FÖ`, `ÖL → ÖR`, `VP → VÄ`, `TK → TV`, `ST → SV`, `KT → KV`, `DL → DJ`, `FL → FJ`, `TG → TJ`, `DF → DY`, `NG → NY`, `BG → BY`, `SG → SY`, `ZG → ZY`, `XG → XY`, `FG → FY`, `GR → GY`, `JR → JA`, `JÅ → JE`, `MR → MÖ`, `RG → RR`, `MG → MA`, `EZ → EE`, `EI → EU`. J, Å, X and Z live only on Alpha+, so these
+`ÅP → ÅK`, `ÅJ → ÅR`, `FD → FÖ`, `ÖL → ÖR`, `VP → VÄ`, `TK → TV`, `ST → SV`, `KT → KV`, `DL → DJ`, `FL → FJ`, `TG → TJ`, `DF → DY`, `NG → NY`, `BG → BY`, `SG → SY`, `ZG → ZY`, `XG → XY`, `FG → FY`, `GR → GY`, `JR → JA`, `JÅ → JE`, `MR → MÖ`, `RG → RR`, `MG → MA`, `EZ → EE`, `EI → EU`. J, Å, X and Z live only on Alpha+, so these
 finish common bigrams without releasing the layer. The left half of Alpha+ is
 `T K S Caps` on top (pos 0 is `&none`), `N J R G B` on the home row and
 `V F D L PrtSc` below. `FD` and `ÖL` chain: base F, then D and L on Alpha+
