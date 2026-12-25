@@ -96,7 +96,7 @@ parse_config:
     "&AK_AA": {t: "Å", h: "RSHIFT", s: "J→E"}
     "&AK_Z": {t: "Z", s: "E→E J→O K→O"}
     "&AK_I": {t: "I", s: "E→U"}
-    "&AK_MINUS": {t: "-", s: ";→⏎ J→Ä"}
+    "&AK_MINUS": {t: "-", s: ";→⏎ JF→Ä"}
     "&AK_LPAR": {t: "(", h: "LALT", s: "'→T"}
     "&AK_RPAR": {t: ")", h: "RCTRL", s: "'→S"}
     "&AK_EQUAL": {t: "=", s: "'→V"}

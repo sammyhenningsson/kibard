@@ -307,7 +307,7 @@
 
         // One-way adaptive keys on Alpha+: right after J, K, P, Å, F, Ö, V, T, S, D, G, M, R, E, N, B, Z or X, a key
         // on the same layer types the letter that usually follows, so the
-        // thumb never has to let go of Alpha+. J- -> JÄ, JZ -> JO, JE -> JU, KE -> KU, KZ -> KO, PX -> PP,
+        // thumb never has to let go of Alpha+. J- -> JÄ, F- -> FÄ, JZ -> JO, JE -> JU, KE -> KU, KZ -> KO, PX -> PP,
         // ÅX -> ÅE, ÅP -> ÅK, ÅJ -> ÅR, FD -> FÖ, ÖL -> ÖR, VP -> VÄ,
         // TK -> TV, ST -> SV, KT -> KV, DL -> DJ, FL -> FJ, TG -> TJ, DF -> DY, NG -> NY, BG -> BY, SG -> SY, ZG -> ZY, XG -> XY, FG -> FY, GR -> GY, JR -> JA, JX -> JA, KX -> KA, VX -> VA, JÅ -> JE, MR -> MÖ, RG -> RR, MG -> MA, EZ -> EE,
         // EI -> EU. FD and ÖL chain: F, then D and L on Alpha+, types FÖR, and J Ö L types JÖR. A and Y have no key on Alpha+:
@@ -456,6 +456,7 @@
 
             ak_semi_minus { trigger-keys = <SE_SEMI>; bindings = <&kp RET>; max-prior-idle-ms = <AS_IDLE_MS>; };
             ak_jminus { trigger-keys = <J>; bindings = <&kp SE_ADIA>; max-prior-idle-ms = <AS_IDLE_MS>; };
+            ak_fminus { trigger-keys = <F>; bindings = <&kp SE_ADIA>; max-prior-idle-ms = <AS_IDLE_MS>; };
         };
 
         // Contractions on Symbols: right after the apostrophe, ( types T,
