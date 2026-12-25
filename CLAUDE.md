@@ -75,7 +75,7 @@ Defined in `config/kibard.keymap`. Layer indices:
 | 4 | Mouse | `HML_LT L_MOUSE N` hold (pos 10) |
 | 5 | Alpha+ | right thumb hold (`LT_TH L_ALPHAP TAB`, pos 33), or `lt L_ALPHAP N0` on Numpad (pos 33) |
 | 6 | Navigate | right thumb hold (`LT_TH L_NAV RET`, pos 32) |
-| 7 | Vim | `lt L_VIM B` / `lt L_VIM V` (pos 14, 15), or `AS_P` / `AS_K` hold on Graphmod (`lt L_VIM`, pos 21, 28) |
+| 7 | Vim | `lt L_VIM B` / `AS_V` (`lt L_VIM V`) hold on Graphmod (pos 14, 15), or `AS_P` / `AS_K` hold on Graphmod (`lt L_VIM`, pos 21, 28) |
 | 8 | Functions | `to L_FUNC` from Navigate (pos 2) |
 | 9 | BT (Bluetooth/system) | `AS_W` (`lt L_BT W`) / `lt L_BT U` hold on Graphmod (pos 1, 8) |
 | 10 | Hex | `LT_TH L_HEX SE_PLUS` / `LT_TH L_HEX SE_POUND` hold on Numpad (pos 19, 14) |
@@ -149,8 +149,8 @@ bindings.
 (urob's `zmk-adaptive-key` module): right after the trigger, a key types a
 different letter. Two are swaps `[X, Y, Z]`, where right after X keys Y and Z
 trade places (a pair of adaptive keys pointing at each other): `[U, E, O]`
-and `[S, D, C]`. The rest are one-way: `HD → HÅ`, `HK → HJ`, `KC → KE`, `KP → KO`, `PK → PO`, `PC → PR`, `FC → FL`, `HC → HL`, `FQ → FJ`, `OQ → OA`, `GW → GS`, `KW → KU`, `CW → CH`, `UW → UK`, `NR → NN`, `Esc K → Esc .`, `Esc Ö → Esc -`, `Shift+I E → I␣` (only after a capital I), and C repeats L or M (`LC → LL`, `MC → MM`).
-They live on `AS_E`, `AS_R`, `AS_O`, `AS_D`, `AS_C`, `AS_Q`, `AS_P`, `AS_K`, `AS_W` and `AS_OO` (which keep their holds: Vim on P and K, BT on W, Ctrl+Alt on Ö). A rule fires only while typing: the
+and `[S, D, C]`. The rest are one-way: `HD → HÅ`, `HK → HJ`, `KC → KE`, `KP → KO`, `PK → PO`, `PC → PR`, `FC → FL`, `HC → HL`, `FQ → FJ`, `OQ → OA`, `GW → GS`, `KW → KU`, `CW → CH`, `UW → UK`, `NR → NN`, `MV → MT`, `Esc K → Esc .`, `Esc Ö → Esc -`, `Shift+I E → I␣` (only after a capital I), and C repeats L or M (`LC → LL`, `MC → MM`).
+They live on `AS_E`, `AS_R`, `AS_O`, `AS_D`, `AS_C`, `AS_Q`, `AS_P`, `AS_K`, `AS_W`, `AS_V` and `AS_OO` (which keep their holds: Vim on P, K and V, BT on W, Ctrl+Alt on Ö). A rule fires only while typing: the
 trigger must be pressed less than `AS_IDLE_MS` (400 ms) earlier, with no modifier
 other than Shift (`strict-modifiers` plus `LS`/`RS` triggers via `AS_TRIGGER`),
 so shortcuts like Ctrl+F don't trigger it. Adapted output is a plain `&kp` with
