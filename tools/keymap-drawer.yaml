@@ -79,13 +79,13 @@ parse_config:
     "&AS_C": {t: "C", s: "S→D K→E FH→L P→R LM×2"}
     "&AS_Q": {t: "Q", s: "F→J O→A L→F"}
     "&AS_P": {t: "P", h: "Vim", s: "K→O"}
-    "&AS_K": {t: "K", h: "Vim", s: "H→J P→O ⎋→."}
+    "&AS_K": {t: "K", h: "Vim", s: "H→J ⎋→."}
     "&AS_W": {t: "W", h: "BT", s: "G→S K→U C→H U→K"}
     "&AS_V": {t: "V", h: "Vim", s: "M→T"}
     "&AS_OO": {t: "Ö", h: "Ctrl+Alt", s: "⎋→-"}
     "&AK_P": {t: "P", h: "LALT", s: "V→Ä Å→K"}
     "&AK_X": {t: "X", h: "LCTRL", s: "P→P Å→E JKV→A"}
-    "&AK_E": {t: "E", s: "J→U K→U"}
+    "&AK_E": {t: "E", s: "JK→U O→Ä"}
     "&AK_K": {t: "K", s: "T→V"}
     "&AK_T": {t: "T", s: "S→V K→V"}
     "&AK_D": {t: "D", s: "F→Ö"}

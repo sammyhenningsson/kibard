@@ -196,7 +196,7 @@
         // Adaptive keys on Graphmod. Two are swaps [X, Y, Z]: right after X,
         // keys Y and Z trade places, via a pair of adaptive keys pointing at
         // each other: [U, E, O] and [S, D, C]. The rest are one-way: HD -> HÅ,
-        // HK -> HJ, KC -> KE, KP -> KO, PK -> PO, PC -> PR, FC -> FL, HC -> HL, FQ -> FJ,
+        // HK -> HJ, KC -> KE, KP -> KO, PC -> PR, FC -> FL, HC -> HL, FQ -> FJ,
         // OQ -> OA, LQ -> LF, GW -> GS, KW -> KU, CW -> CH, UW -> UK, NR -> NN, MV -> MT, and C repeats L or M: LC -> LL, MC -> MM.
         // After a capital I only, E types Space (`I am`); a lowercase i leaves E alone.
         // Esc K -> Esc . and Esc Ö -> Esc - are the rules with a non-letter trigger.
@@ -282,7 +282,6 @@
             bindings = <&lt L_VIM K>;
 
             as_hk { trigger-keys = <AS_TRIGGER(H)>; bindings = <&kp J>; AS_GUARD };
-            as_pk { trigger-keys = <AS_TRIGGER(P)>; bindings = <&kp O>; AS_GUARD };
             as_esck { trigger-keys = <ESC>; bindings = <&kp DOT>; AS_GUARD };
         };
 
@@ -314,9 +313,9 @@
         };
 
 
-        // One-way adaptive keys on Alpha+: right after J, K, P, Å, F, Ö, V, T, S, D, G, M, R, E, N, B, L, Z or X, a key
+        // One-way adaptive keys on Alpha+: right after J, K, P, Å, F, Ö, V, T, S, D, G, M, R, E, O, N, B, L, Z or X, a key
         // on the same layer types the letter that usually follows, so the
-        // thumb never has to let go of Alpha+. J- -> JÄ, F- -> FÄ, JZ -> JO, JE -> JU, KE -> KU, KZ -> KO, PX -> PP,
+        // thumb never has to let go of Alpha+. J- -> JÄ, F- -> FÄ, JZ -> JO, JE -> JU, KE -> KU, OE -> OÄ, KZ -> KO, PX -> PP,
         // ÅX -> ÅE, ÅP -> ÅK, ÅJ -> ÅR, FD -> FÖ, ÖB -> ÖR, VP -> VÄ,
         // TK -> TV, ST -> SV, KT -> KV, LN -> LV, DB -> DJ, FB -> FJ, TG -> TJ, DF -> DY, NG -> NY, BG -> BY, SG -> SY, ZG -> ZY, XG -> XY, FG -> FY, GR -> GY, JR -> JA, JX -> JA, KX -> KA, VX -> VA, JÅ -> JE, MR -> MÖ, RG -> RR, MG -> MA, EZ -> EE,
         // EI -> EU. FD and ÖB chain: F, then D and B on Alpha+, types FÖR, and J Ö B types JÖR.
@@ -342,6 +341,7 @@
 
             ak_je { trigger-keys = <J>; bindings = <&kp U>; max-prior-idle-ms = <AS_IDLE_MS>; };
             ak_ke { trigger-keys = <K>; bindings = <&kp U>; max-prior-idle-ms = <AS_IDLE_MS>; };
+            ak_oe { trigger-keys = <O>; bindings = <&kp SE_ADIA>; max-prior-idle-ms = <AS_IDLE_MS>; };
         };
 
         AK_P: AK_P {
