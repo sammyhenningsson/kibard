@@ -138,7 +138,7 @@ overrides near the top of `kibard.keymap`; the two numbers are
 layers work right after it. `HMR_LT` is its right-hand mirror, used for `+`
 on Symbols (pos 19) → Symbols+.
 
-Alpha+ has the same home row mods as Graphmod: Shift on J (pos 11, inside `AK_J`), Ctrl on R
+Alpha+ has the same home row mods as Graphmod: Super on N (pos 10, inside `AK_NV`), Shift on J (pos 11, inside `AK_J`), Ctrl on R
 (pos 12, inside `AK_R`), Alt on G (pos 13, inside `AK_G`), Alt on P (pos 16, inside `AK_P`), Ctrl on X and
 Shift on Å (inside `AK_AA`). `tools/sync-oryx.py` expands one-argument `#define`s before reading
 bindings.
@@ -157,13 +157,15 @@ so shortcuts like Ctrl+F don't trigger it. Adapted output is a plain `&kp` with
 no home-row-mod or layer hold.
 
 `AK_*` are one-way adaptive keys on Alpha+ (layer 5): `J- → JÄ`, `F- → FÄ`, `JZ → JO`, `JE → JU`, `KE → KU`, `KZ → KO`, `PX → PP`, `ÅX → ÅE`,
-`ÅP → ÅK`, `ÅJ → ÅR`, `FD → FÖ`, `ÖL → ÖR`, `VP → VÄ`, `TK → TV`, `ST → SV`, `KT → KV`, `DL → DJ`, `FL → FJ`, `TG → TJ`, `DF → DY`, `NG → NY`, `BG → BY`, `SG → SY`, `ZG → ZY`, `XG → XY`, `FG → FY`, `GR → GY`, `JR → JA`, `JX → JA`, `KX → KA`, `VX → VA`, `JÅ → JE`, `MR → MÖ`, `RG → RR`, `MG → MA`, `EZ → EE`, `EI → EU`. J, Å, X and Z live only on Alpha+, so these
+`ÅP → ÅK`, `ÅJ → ÅR`, `FD → FÖ`, `AD → AL`, `ED → EL`, `ÖB → ÖR`, `VP → VÄ`, `TK → TV`, `ST → SV`, `KT → KV`, `LN → LV`, `DB → DJ`, `FB → FJ`, `TG → TJ`, `DF → DY`, `NG → NY`, `BG → BY`, `SG → SY`, `ZG → ZY`, `XG → XY`, `FG → FY`, `GR → GY`, `JR → JA`, `JX → JA`, `KX → KA`, `VX → VA`, `JÅ → JE`, `MR → MÖ`, `RG → RR`, `MG → MA`, `EZ → EE`, `EI → EU`. J, Å, X and Z live only on Alpha+, so these
 finish common bigrams without releasing the layer. The left half of Alpha+ is
-`T K S Caps` on top (pos 0 is `&none`), `N J R G B` on the home row and
-`V F D L PrtSc` below. `FD` and `ÖL` chain: base F, then D and L on Alpha+
-(pos 22, 23), types `för`. Ö is also a plain key on Alpha+ (pos 29), so J Ö L types `jör`; `:` is at pos 25.
-`DL → DJ`, `FL → FJ` and `TG → TJ` type J after D, F and T. V sits under the pinky (pos 20), and `TK → TV`, `ST → SV` and `KT → KV` also
-type it after T, S and K. A and Y are not on Alpha+: `JR → JA`, `JX → JA`, `KX → KA`, `VX → VA` and `MG → MA` type A after J, K, V and M, and
+`T K S Caps` on top (pos 0 is `&none`), `N J R G L` on the home row and
+`V F D B PrtSc` below. `FD` and `ÖB` chain: base F, then D and B on Alpha+
+(pos 22, 23), types `för`. Ö is also a plain key on Alpha+ (pos 29), so J Ö B types `jör`; `:` is at pos 25.
+L (pos 14) has no rules, so base F, then D, L and J on Alpha+ types `följ`. `AD → AL` and `ED → EL` put L next to F
+(pos 21) for `alf` and `elf`; to get a D after A or E, use the base-layer D.
+`DB → DJ`, `FB → FJ` and `TG → TJ` type J after D, F and T. V sits under the pinky (pos 20), and `TK → TV`, `ST → SV`, `KT → KV` and `LN → LV` also
+type it after T, S, K and L. A and Y are not on Alpha+: `JR → JA`, `JX → JA`, `KX → KA`, `VX → VA` and `MG → MA` type A after J, K, V and M, and
 `DF → DY`, `NG → NY`, `BG → BY`, `SG → SY`, `ZG → ZY`, `XG → XY`, `FG → FY` and `GR → GY` type Y. Like the `AS_*` keys, they fire only
 within `AS_IDLE_MS` of the trigger, but without `strict-modifiers`.
 
