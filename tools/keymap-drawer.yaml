@@ -77,7 +77,7 @@ parse_config:
     "&AS_R": {t: "R", h: "LSHIFT", s: "N→N"}
     "&AS_D": {t: "D", s: "S→C H→Å"}
     "&AS_C": {t: "C", s: "S→D K→E FH→L P→R LM×2"}
-    "&AS_Q": {t: "Q", s: "F→J O→A"}
+    "&AS_Q": {t: "Q", s: "F→J O→A L→F"}
     "&AS_P": {t: "P", h: "Vim", s: "K→O"}
     "&AS_K": {t: "K", h: "Vim", s: "H→J P→O ⎋→."}
     "&AS_W": {t: "W", h: "BT", s: "G→S K→U C→H U→K"}
@@ -88,7 +88,7 @@ parse_config:
     "&AK_E": {t: "E", s: "J→U K→U"}
     "&AK_K": {t: "K", s: "T→V"}
     "&AK_T": {t: "T", s: "S→V K→V"}
-    "&AK_D": {t: "D", s: "F→Ö AE→L"}
+    "&AK_D": {t: "D", s: "F→Ö"}
     "&AK_F": {t: "F", s: "D→Y"}
     "&AK_G": {t: "G", h: "LALT", s: "NBSZXF→Y T→J R→R M→A"}
     "&AK_J": {t: "J", h: "LSHIFT", s: "Å→R"}

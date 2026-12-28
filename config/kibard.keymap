@@ -197,7 +197,7 @@
         // keys Y and Z trade places, via a pair of adaptive keys pointing at
         // each other: [U, E, O] and [S, D, C]. The rest are one-way: HD -> HÅ,
         // HK -> HJ, KC -> KE, KP -> KO, PK -> PO, PC -> PR, FC -> FL, HC -> HL, FQ -> FJ,
-        // OQ -> OA, GW -> GS, KW -> KU, CW -> CH, UW -> UK, NR -> NN, MV -> MT, and C repeats L or M: LC -> LL, MC -> MM.
+        // OQ -> OA, LQ -> LF, GW -> GS, KW -> KU, CW -> CH, UW -> UK, NR -> NN, MV -> MT, and C repeats L or M: LC -> LL, MC -> MM.
         // After a capital I only, E types Space (`I am`); a lowercase i leaves E alone.
         // Esc K -> Esc . and Esc Ö -> Esc - are the rules with a non-letter trigger.
         // Output is a plain &kp: a rule only fires mid-word, where a hold is
@@ -265,6 +265,7 @@
 
             as_fq { trigger-keys = <AS_TRIGGER(F)>; bindings = <&kp J>; AS_GUARD };
             as_oq { trigger-keys = <AS_TRIGGER(O)>; bindings = <&kp A>; AS_GUARD };
+            as_lq { trigger-keys = <AS_TRIGGER(L)>; bindings = <&kp F>; AS_GUARD };
         };
 
         AS_P: AS_P {
@@ -313,13 +314,13 @@
         };
 
 
-        // One-way adaptive keys on Alpha+: right after J, K, P, Å, F, Ö, V, T, S, D, G, M, R, E, A, N, B, L, Z or X, a key
+        // One-way adaptive keys on Alpha+: right after J, K, P, Å, F, Ö, V, T, S, D, G, M, R, E, N, B, L, Z or X, a key
         // on the same layer types the letter that usually follows, so the
         // thumb never has to let go of Alpha+. J- -> JÄ, F- -> FÄ, JZ -> JO, JE -> JU, KE -> KU, KZ -> KO, PX -> PP,
-        // ÅX -> ÅE, ÅP -> ÅK, ÅJ -> ÅR, FD -> FÖ, AD -> AL, ED -> EL, ÖB -> ÖR, VP -> VÄ,
+        // ÅX -> ÅE, ÅP -> ÅK, ÅJ -> ÅR, FD -> FÖ, ÖB -> ÖR, VP -> VÄ,
         // TK -> TV, ST -> SV, KT -> KV, LN -> LV, DB -> DJ, FB -> FJ, TG -> TJ, DF -> DY, NG -> NY, BG -> BY, SG -> SY, ZG -> ZY, XG -> XY, FG -> FY, GR -> GY, JR -> JA, JX -> JA, KX -> KA, VX -> VA, JÅ -> JE, MR -> MÖ, RG -> RR, MG -> MA, EZ -> EE,
         // EI -> EU. FD and ÖB chain: F, then D and B on Alpha+, types FÖR, and J Ö B types JÖR.
-        // L is a plain key, so F D L types FÖL. AD and ED put L next to F, for ALF and ELF. A and Y have no key on Alpha+:
+        // L is a plain key, so F D L types FÖL. A and Y have no key on Alpha+:
         // JR -> JA, JX -> JA, KX -> KA, VX -> VA and MG -> MA type A; DF, NG, BG, SG, ZG, XG, FG and GR type Y. Like the Graphmod ones, they only
         // fire within AS_IDLE_MS of the trigger; modifiers aren't checked.
         AK_X: AK_X {
@@ -375,8 +376,6 @@
             bindings = <&kp D>;
 
             ak_fd { trigger-keys = <F>; bindings = <&kp SE_OO>; max-prior-idle-ms = <AS_IDLE_MS>; };
-            ak_ad { trigger-keys = <A>; bindings = <&kp L>; max-prior-idle-ms = <AS_IDLE_MS>; };
-            ak_ed { trigger-keys = <E>; bindings = <&kp L>; max-prior-idle-ms = <AS_IDLE_MS>; };
         };
 
         AK_F: AK_F {
