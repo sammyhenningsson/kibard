@@ -315,10 +315,11 @@
 
         // One-way adaptive keys on Alpha+: right after J, K, P, Å, F, Ö, V, T, S, D, G, M, R, E, O, N, B, L, Z or X, a key
         // on the same layer types the letter that usually follows, so the
-        // thumb never has to let go of Alpha+. J- -> JÄ, F- -> FÄ, JZ -> JO, JE -> JU, KE -> KU, OE -> OÄ, KZ -> KO, PX -> PP,
+        // thumb never has to let go of Alpha+. J- -> JÄ, F- -> FÄ, JZ -> JO, JE -> JU, KE -> KU, OE -> OÄ, KZ -> KO, PZ -> PO, PX -> PP,
         // ÅX -> ÅE, ÅP -> ÅK, ÅJ -> ÅR, FD -> FÖ, ÖB -> ÖR, VP -> VÄ,
         // TK -> TV, ST -> SV, KT -> KV, LN -> LV, DB -> DJ, FB -> FJ, TG -> TJ, DF -> DY, NG -> NY, BG -> BY, SG -> SY, ZG -> ZY, XG -> XY, FG -> FY, GR -> GY, JR -> JA, JX -> JA, KX -> KA, VX -> VA, JÅ -> JE, MR -> MÖ, RG -> RR, MG -> MA, EZ -> EE,
         // EI -> EU. FD and ÖB chain: F, then D and B on Alpha+, types FÖR, and J Ö B types JÖR.
+        // PZ and OE chain too: P Z E types POÄ.
         // L is a plain key, so F D L types FÖL. A and Y have no key on Alpha+:
         // JR -> JA, JX -> JA, KX -> KA, VX -> VA and MG -> MA type A; DF, NG, BG, SG, ZG, XG, FG and GR type Y. Like the Graphmod ones, they only
         // fire within AS_IDLE_MS of the trigger; modifiers aren't checked.
@@ -456,6 +457,7 @@
             ak_ez { trigger-keys = <E>; bindings = <&kp E>; max-prior-idle-ms = <AS_IDLE_MS>; };
             ak_jz { trigger-keys = <J>; bindings = <&kp O>; max-prior-idle-ms = <AS_IDLE_MS>; };
             ak_kz { trigger-keys = <K>; bindings = <&kp O>; max-prior-idle-ms = <AS_IDLE_MS>; };
+            ak_pz { trigger-keys = <P>; bindings = <&kp O>; max-prior-idle-ms = <AS_IDLE_MS>; };
         };
 
         AK_I: AK_I {

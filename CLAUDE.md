@@ -156,12 +156,13 @@ other than Shift (`strict-modifiers` plus `LS`/`RS` triggers via `AS_TRIGGER`),
 so shortcuts like Ctrl+F don't trigger it. Adapted output is a plain `&kp` with
 no home-row-mod or layer hold.
 
-`AK_*` are one-way adaptive keys on Alpha+ (layer 5): `J- → JÄ`, `F- → FÄ`, `JZ → JO`, `JE → JU`, `KE → KU`, `OE → OÄ`, `KZ → KO`, `PX → PP`, `ÅX → ÅE`,
+`AK_*` are one-way adaptive keys on Alpha+ (layer 5): `J- → JÄ`, `F- → FÄ`, `JZ → JO`, `JE → JU`, `KE → KU`, `OE → OÄ`, `KZ → KO`, `PZ → PO`, `PX → PP`, `ÅX → ÅE`,
 `ÅP → ÅK`, `ÅJ → ÅR`, `FD → FÖ`, `ÖB → ÖR`, `VP → VÄ`, `TK → TV`, `ST → SV`, `KT → KV`, `LN → LV`, `DB → DJ`, `FB → FJ`, `TG → TJ`, `DF → DY`, `NG → NY`, `BG → BY`, `SG → SY`, `ZG → ZY`, `XG → XY`, `FG → FY`, `GR → GY`, `JR → JA`, `JX → JA`, `KX → KA`, `VX → VA`, `JÅ → JE`, `MR → MÖ`, `RG → RR`, `MG → MA`, `EZ → EE`, `EI → EU`. J, Å, X and Z live only on Alpha+, so these
 finish common bigrams without releasing the layer. The left half of Alpha+ is
 `T K S Caps` on top (pos 0 is `&none`), `N J R G L` on the home row and
 `V F D B PrtSc` below. `FD` and `ÖB` chain: base F, then D and B on Alpha+
 (pos 22, 23), types `för`. Ö is also a plain key on Alpha+ (pos 29), so J Ö B types `jör`; `:` is at pos 25.
+`PZ` and `OE` chain too: P, Z, E on Alpha+ types `poä` (`poäng`); for `poe` (`poet`), use the base-layer E.
 L (pos 14) has no rules, so base F, then D, L and J on Alpha+ types `följ`.
 `DB → DJ`, `FB → FJ` and `TG → TJ` type J after D, F and T. V sits under the pinky (pos 20), and `TK → TV`, `ST → SV`, `KT → KV` and `LN → LV` also
 type it after T, S, K and L. A and Y are not on Alpha+: `JR → JA`, `JX → JA`, `KX → KA`, `VX → VA` and `MG → MA` type A after J, K, V and M, and
